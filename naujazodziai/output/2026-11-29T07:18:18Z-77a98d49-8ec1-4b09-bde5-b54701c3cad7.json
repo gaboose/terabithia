@@ -1,0 +1,56 @@
+{
+  "uuid": "77a98d49-8ec1-4b09-bde5-b54701c3cad7",
+  "header": "ksenotransplantacija",
+  "publishedDate": 1795936698903,
+  "details": {
+    "Bendroji informacija": {
+      "Kirčiuotos formos": "ksenotransplantãcija",
+      "Kirčiuotė": "1",
+      "Rūšis": "naujai skolintos šaknies žodis",
+      "Žodžio klasė": "skolinys",
+      "Kalbos dalis": "daiktavardis",
+      "Kilmė": "anglų, xenotransplantation < kseno- (graikų k. xenos – „svetimas“) + transplantacija.",
+      "Papildoma informacija": "skolinys pavartotas „Visuotinėje lietuvių enciklopedijoje“ 2013 m.: Rečiau taikoma ksenotransplantacija – vienos rūšies organizmo transplantatas persodinamas kitos rūšies individui (pvz., žmogui persodinamas gyvulio organas). (24 t., p. 84, straipsnis transplantacija).",
+      "Pateikta": "2026-11-29",
+      "Atnaujinta": "2026-11-30"
+    },
+    "Reikšmė ir vartosena": {
+      "Apibrėžtis": "vienos rūšies organizmo dalių (ląstelių, audinių ar organų) persodinimas kitos rūšies organizmui.",
+      "Vartojimo sritys": "medicina (sveikata)",
+      "Vartosenos pavyzdžiai": {
+        "1-as pavyzdys": {
+          "Pavyzdys": "Gyvūnų organų, gyvų ląstelių ir audinių transplantacija žmogaus organizme vadinama ksenotransplantacija. Neseniai eksperimento būdu nustatyta, kad genetiškai modifikuotų kiaulių organų transplantacija babuinų organizme duoda gerus rezultatus, ir tai teikia vilčių ateityje kiaulių organus transplantuoti žmogaus organizme.",
+          "Šaltinis": "mokslasplius.lt (savaitraštis „Mokslo Lietuva“).",
+          "Šaltinio rūšis": "internetinė žiniasklaida",
+          "Metai": "2005",
+          "Kita metrika": "06 05.",
+          "Pavyzdį pateikė": "Rita M."
+        },
+        "2-as pavyzdys": {
+          "Pavyzdys": "Daugiau negu 100 tūkst. JAV gyventojų laukia organų transplantacijų. Ksenotransplantacijos (iš gyvūno žmogui) pasiekimai laukiantiesiems gali suteikti naujų vilčių. Kovo viduryje Masačiusetso ligoninės Bostone gydytojai žmogui atliko sėkmingą kiaulės inksto persodinimą.",
+          "Šaltinis": "delfi.lt",
+          "Šaltinio rūšis": "internetinė žiniasklaida",
+          "Metai": "2024",
+          "Kita metrika": "06 18.",
+          "Pavyzdį pateikė": "Rita M."
+        },
+        "3-ias pavyzdys": {
+          "Pavyzdys": "T. Andrewsas žinojo, kad ksenotransplantacija – gyvūno organo persodinimas žmogui – yra rizikinga procedūra, tačiau sakė, jog jei tai leistų jam išvengti dializės ir padėtų kitiems žmonėms, turintiems inkstų problemų, rizikuoti būtų verta. CNN dokumentiniame filme „Dr. Sanjay Gupta Reports: Animal Pharm“ jis CNN vyriausiajam medicinos korespondentui Sanjay’ui Guptai sakė, kad kiaulės inkstas leido jam vėl pasijusti energingam ir gyvybingam.",
+          "Šaltinis": "lrt.lt, aut. Elizabet Glazkova.",
+          "Šaltinio rūšis": "internetinė žiniasklaida",
+          "Metai": "2026",
+          "Kita metrika": "01 23.",
+          "Pavyzdį pateikė": "Rita M."
+        },
+        "4-as pavyzdys": {
+          "Pavyzdys": "Žinoma, senėjimą tirti verta. Genų terapija, trimatis biospausdinimas, ksenotransplantacija ir su amžiumi susijusių ligų prevencija galėtų būti naudingi milijonams žmonių.",
+          "Šaltinis": "delfi.lt",
+          "Šaltinio rūšis": "internetinė žiniasklaida",
+          "Metai": "2026",
+          "Kita metrika": "11 29.",
+          "Pavyzdį pateikė": "Rita M."
+        }
+      }
+    }
+  }
+}
