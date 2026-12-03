@@ -1,0 +1,50 @@
+{
+  "uuid": "5fe72cc8-7cf4-4293-a426-f8186515e93c",
+  "header": "planktonynas",
+  "publishedDate": 1796285415605,
+  "details": {
+    "Bendroji informacija": {
+      "Kirčiuotos formos": "planktonýnas",
+      "Kirčiuotė": "1",
+      "Rūšis": "naujadaras",
+      "Žodžio klasė": "darinys [hibridas]",
+      "Kalbos dalis": "daiktavardis",
+      "Kilmė": "lietuvių, < planktònas (graikų k. plankton „klajojantis“).",
+      "Duomenų pateikėjai": "pirmasis apie naujažodį pranešė Erikas (2026-12-02).",
+      "Pateikta": "2026-12-03"
+    },
+    "Reikšmė ir vartosena": {
+      "Apibrėžtis": "smulkių biuro darbuotojų visuma.",
+      "Vartojimo sritys": "administravimas",
+      "Funkciniai atspalviai": "laisvasis stilius",
+      "Ekspresiniai atspalviai": "menkinamasis",
+      "Kiti variantai": "biuro planktonas; ofisynas2",
+      "Vartosenos pavyzdžiai": {
+        "1-as pavyzdys": {
+          "Pavyzdys": "Šiandien šnekėjau su kolege gyvenančia Antakalny. Neturiu jokių sąsąjų su buvimu Antakalnio g. planktonyno į ofisus keliavimo metu.",
+          "Šaltinis": "miestai.net/forumas",
+          "Šaltinio rūšis": "el. komunikacija",
+          "Metai": "2025",
+          "Kita metrika": "10 10.",
+          "Pavyzdį pateikė": "Rita M."
+        },
+        "2-as pavyzdys": {
+          "Pavyzdys": "Stengias virš visiško planktonyno pakilt. Biški didesne krevete nori pasijaut, nei kiti. Iš vienos pusės (kolegų atžvilgiu) negražus elgesys. Bet ofisynas yra rat race, visi turi tik apie save galvot, kad bent kažkiek prasimuštų iš dugno. Tai manau kad protingas žmogus.",
+          "Šaltinis": "reddit.com",
+          "Šaltinio rūšis": "el. komunikacija",
+          "Metai": "2026",
+          "Kita metrika": "gruodis.",
+          "Pavyzdį pateikė": "Erikas (2026-12-02)."
+        },
+        "3-ias pavyzdys": {
+          "Pavyzdys": "Sveiki, dirbu ofisini darba ir daznai tenka susidurti su savoka planktonas. Daznai sulaukiu repliku is kitu ka planktonas? Kaip planktonyne sekas? Nuo kada ofisinis darbas tiek patyciu sulaukia? Stroiscikas [...] vadina mane ofiso planktonu....",
+          "Šaltinis": "reddit.com",
+          "Šaltinio rūšis": "el. komunikacija",
+          "Metai": "2026",
+          "Kita metrika": "vasaris.",
+          "Pavyzdį pateikė": "Rita M."
+        }
+      }
+    }
+  }
+}
