@@ -1,0 +1,59 @@
+{
+  "uuid": "b4b1c59f-1d13-48af-98ad-23521a299942",
+  "header": "slopaganda",
+  "publishedDate": 1796332485026,
+  "details": {
+    "Bendroji informacija": {
+      "Kirčiuotos formos": "slopagánda",
+      "Kirčiuotė": "1",
+      "Rūšis": "naujai skolintos šaknies žodis",
+      "Žodžio klasė": "skolinys",
+      "Kalbos dalis": "daiktavardis",
+      "Kilmė": "anglų, slopaganda < slop „nekokybiškas DI sukurtas turinys“ + propaganda.",
+      "Ypatingieji požymiai": "kontaminacinis skolinys",
+      "Giminiški naujažodžiai": "hahaganda; homopropaganda; slopas",
+      "Duomenų pateikėjai": "pirmoji apie naujažodį pranešė duomenyno lankytoja (2026-12-03).",
+      "Pateikta": "2026-12-03",
+      "Atnaujinta": "2026-12-04"
+    },
+    "Reikšmė ir vartosena": {
+      "Apibrėžtis": "šališka ar klaidinanti DI sugeneruota informacija, platinama siekiant manipuliuoti nuomonėmis, emocijomis ar primesti tam tikrą požiūrį.",
+      "Vartojimo sritys": "bendroji vartosena, el. komunikacija",
+      "Sąsajos": "slopas",
+      "Vartosenos pavyzdžiai": {
+        "1-as pavyzdys": {
+          "Pavyzdys": "Dainos tekstas parašytas iš Amerikos vartotojo požiūrio taško, jame peikiama D. Trumpo ekonominė politika ir kasdienis gyvenimas JAV plačiąja prasme. Nors muzikinis vaizdo klipas yra sukurtas dirbtinio intelekto – tai CGTN reklamuoja, kitaip nei kai kurios amerikietiškos „slopagandos“ (redaktoriaus pastaba: dirbtinio intelekto kontekste, DI technologijų naudojimas informacijos sklaidos valdymui taip, kad tam tikros temos, nuomonės ar balsai būtų nepastebimai slopinami, nutylimi, ar išstumti iš viešosios erdvės, nesukeliant atviros konfrontacijos ar cenzūros įspūdžio), – jame taip pat naudojami klipai ir garso įrašai iš realių šaltinių, pavyzdžiui, Trumpo mitingų, „Tesla“ protestų ir Amerikos socialinės žiniasklaidos.",
+          "Šaltinis": "dgnaujienos.lt, aut. Gediminas Ruibys.",
+          "Šaltinio rūšis": "įvairi interneto informacija",
+          "Metai": "2025",
+          "Kita metrika": "04 06.",
+          "Pavyzdį pateikė": "Rita M."
+        },
+        "2-as pavyzdys": {
+          "Pavyzdys": "Su socialinių tinklų ir Z kartos atsiradimu diplomatijoje konfliktų kontekste susiformavo „memų lygio“ komunikacija, kai politiniai pranešimai pateikiami kaip humoras ir montažai su trumpais vaizdo įrašais ar DI sukurtomis scenomis. Tai vadinama kognityviniu karu arba „slopaganda“ [terminas kilęs iš angliško žodžio „slop“ (pažodžiui – „šlamštas“), kuriuo apibūdinamas masiškai gaminamas, mažai pastangų reikalaujantis ir prastos kokybės skaitmeninis turinys, ypač toks, kurį sukuria dirbtinis intelektas – LRT] – masine pigaus, tačiau sparčiai plintančio turinio gamyba, kurį sunku atskirti nuo satyros ar propagandos.",
+          "Šaltinis": "lrt.lt, aut. Yurii Svyrydiuk.",
+          "Šaltinio rūšis": "internetinė žiniasklaida",
+          "Metai": "2026",
+          "Kita metrika": "07 14.",
+          "Pavyzdį pateikė": "Rita M."
+        },
+        "3-ias pavyzdys": {
+          "Pavyzdys": "Iniciatyvą, skirtą 9–12 klasių moksleiviams, organizavo Lietuvos Respublikos Vyriausybės kanceliarija kartu su analitiniu centru „Debunk.org“. Virtualaus renginio metu moksleiviai atliko praktines užduotis, reikalaujančias atskirti faktus nuo manipuliacijų, atpažinti dirbtinio intelekto (DI) generuotą turinį, suprasti socialinių tinklų algoritmų veikimą bei pastebėti reiškinį „slopaganda“ – masinį pigios DI propagandos platinimą.",
+          "Šaltinis": "lrv.lt",
+          "Šaltinio rūšis": "įvairi interneto informacija",
+          "Metai": "2026",
+          "Kita metrika": "10 22.",
+          "Pavyzdį pateikė": "Rita M."
+        },
+        "4-as pavyzdys": {
+          "Pavyzdys": "Oksfordo universiteto leidyklos Metų žodis – „slopaganda“ [antraštė] Oksfordo universiteto leidykla (OUP) antradienį paskelbė, kad 2026-aisiais Metų žodžiu išrinktas žodis „slopaganda“. Tai šnekamosios kalbos terminas, apibūdinantis generatyviniu dirbtiniu intelektu (DI) sukurtą nekokybišką turinį internete. [...]„Priešingai nei tradicinės vaizdo klastotės ar melagienos, kuriomis siekiama apgauti melu, „slopaganda“ dažnai vaizduoja absurdiškus vaizdus, keliančius gilias reakcijas, kuriomis siekiama paveikti mūsų pamatines pažiūras“, – pažymėjo jis.",
+          "Šaltinis": "lrt.lt (BNS).",
+          "Šaltinio rūšis": "internetinė žiniasklaida",
+          "Metai": "2026",
+          "Kita metrika": "12 02.",
+          "Pavyzdį pateikė": "duomenyno lankytoja (2026-12-03)."
+        }
+      }
+    }
+  }
+}
