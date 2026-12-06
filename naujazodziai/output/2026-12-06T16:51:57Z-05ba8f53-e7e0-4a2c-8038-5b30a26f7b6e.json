@@ -1,0 +1,66 @@
+{
+  "uuid": "05ba8f53-e7e0-4a2c-8038-5b30a26f7b6e",
+  "header": "vaibkoderis, -ė",
+  "publishedDate": 1796575917642,
+  "details": {
+    "Bendroji informacija": {
+      "Kirčiuotos formos": "vaibkòderis, vaibkòderė",
+      "Kirčiuotė": "1",
+      "Rūšis": "naujai skolintos šaknies žodis",
+      "Žodžio klasė": "skolinys",
+      "Kalbos dalis": "daiktavardis",
+      "Formos variantai": "vibecoderis, -ė.",
+      "Kilmė": "anglų, vibe coder.",
+      "Duomenų pateikėjai": "pirmoji apie naujažodį pranešė duomenyno lankytoja (2026-12-06).",
+      "Giminiški naujažodžiai": "suvaibkodinti; vaibkodinti",
+      "Pateikta": "2026-12-06"
+    },
+    "Reikšmė ir vartosena": {
+      "Apibrėžtis": "neprofesionalas, atliekantis programavimo darbus, ne pats rašydamas programinį kodą, o pateikdamas užklausas dirbtiniam intelektui.",
+      "Vartojimo sritys": "kompiuterija, technologijos",
+      "Sąsajos": "DI; suvaibkodinti; vaibkodinti",
+      "Vartosenos pavyzdžiai": {
+        "1-as pavyzdys": {
+          "Pavyzdys": "Socialiniuose tinkluose vaibkoderiai dalinasi įspūdingomis istorijomis apie tai, kaip vos per kelias minutes sukūrė sudėtingus prototipus ar net pilnas aplikacijas. Tačiau programinės įrangos inžinerijos ekspertai tam turi ir kitokį požiūrį. Jie primena, kad greitaisiais metodais sukurti rezultatai dažnai turi paslėptą kainą, kurią teks sumokėti vėliau. [...]Ekspertai pastebi, kad „vibe coding” puikiai tinka idėjų prototipams. Tačiau projektui išaugus, pasikliauti vien tik DI kuriamais projektais nepavyksta. DI generuojamas kodas dažnai būna netvarkingas, sunkiai palaikomas ir pilnas saugumo spragų. Kitaip nei dažnas programavimo pagrindų neturintis „vaibkoderis”, patyręs programinės įrangos inžinierius žino, kaip aptikti ir išspręsti šias problemas.",
+          "Šaltinis": "15min.lt",
+          "Šaltinio rūšis": "internetinė žiniasklaida",
+          "Metai": "2026",
+          "Kita metrika": "01 06.",
+          "Pavyzdį pateikė": "duomenyno lankytoja (2026-12-06)."
+        },
+        "2-as pavyzdys": {
+          "Pavyzdys": "Ieškom įdarbinti pilnai darbo dienai pažengusius vaibkoderius (nebūtinai Vilniuje), fintech įmonėje. Galėsiu papasakoti gyvai.",
+          "Šaltinis": "facebook.com",
+          "Šaltinio rūšis": "el. komunikacija",
+          "Metai": "2026",
+          "Kita metrika": "09 22.",
+          "Pavyzdį pateikė": "Rita M."
+        },
+        "3-ias pavyzdys": {
+          "Pavyzdys": "Tik žinoma su lokalizacijų niuansais reikia nesuklysti, todėl samdykitės žmogų žinantį ir suprantantį, no kokį nors vaibkoderį :)",
+          "Šaltinis": "paslaugos.lt",
+          "Šaltinio rūšis": "el. komunikacija",
+          "Metai": "2026",
+          "Kita metrika": "rugsėjis.",
+          "Pavyzdį pateikė": "Rita M."
+        },
+        "4-as pavyzdys": {
+          "Pavyzdys": "Dauguma nori buti vaibkoderiais, o ne IT specialistais. Kas srėbs visą jovalą po to?",
+          "Šaltinis": "reddit.com",
+          "Šaltinio rūšis": "el. komunikacija",
+          "Metai": "2026",
+          "Kita metrika": "rugsėjis.",
+          "Pavyzdį pateikė": "Rita M."
+        },
+        "5-as pavyzdys": {
+          "Pavyzdys": "Geriau jau visiskai zemas vibecoderis, kuris pripazista, kad nesupranta nieko ir vibecodina, nei aukstas susireiksmines programuotojas.",
+          "Šaltinis": "reddit.com",
+          "Šaltinio rūšis": "el. komunikacija",
+          "Metai": "2026",
+          "Kita metrika": "spalis.",
+          "Pavyzdį pateikė": "Rita M."
+        }
+      }
+    }
+  }
+}

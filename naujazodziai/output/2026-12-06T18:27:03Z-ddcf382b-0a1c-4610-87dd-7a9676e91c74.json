@@ -1,0 +1,48 @@
+{
+  "uuid": "ddcf382b-0a1c-4610-87dd-7a9676e91c74",
+  "header": "vaibkodinti",
+  "publishedDate": 1796581623192,
+  "details": {
+    "Bendroji informacija": {
+      "Kirčiuotos formos": "vaibkòdinti, vaibkòdina, vaibkòdino",
+      "Rūšis": "naujai skolintos šaknies žodis",
+      "Žodžio klasė": "skolinys",
+      "Kalbos dalis": "veiksmažodis",
+      "Formos variantai": "vibekodinti.",
+      "Kilmė": "anglų, to vibecode.",
+      "Giminiški naujažodžiai": "suvaibkodinti; vaibkoderis, -ė",
+      "Pateikta": "2026-12-06"
+    },
+    "Reikšmė ir vartosena": {
+      "Apibrėžtis": "atlikti programavimo darbus, ne rašant programinį kodą, o pateikiant užklausas dirbtiniam intelektui.",
+      "Vartojimo sritys": "kompiuterija, technologijos",
+      "Sąsajos": "suvaibkodinti; vaibkoderis, -ė",
+      "Vartosenos pavyzdžiai": {
+        "1-as pavyzdys": {
+          "Pavyzdys": "Suvaibkodinti MVP gali bet kuris žmogus turintis AI ir gebantis promptą parašyti. Problemos prasideda vėliau, kai tie, kurie vaibkodina, neturi žalio supratimo, kaip iš tikrųjų sistemos turi veikti. AI yra įrankis, palengvinantis programuotojo darbą, ne jį pakeičiantis. Kitaip pasakius, kad turėtum kokybišką produktą generuotą su AI, turi turėti pakankamai nemažai košės savo galvoje ir suprasti programavimą, kad galėtum teisingai vaibkodinti ir kreipti AI teisinga linkme.",
+          "Šaltinis": "reddit.com",
+          "Šaltinio rūšis": "el. komunikacija",
+          "Metai": "2026",
+          "Kita metrika": "rugsėjis.",
+          "Pavyzdį pateikė": "Rita M."
+        },
+        "2-as pavyzdys": {
+          "Pavyzdys": "Turiu aplinkoje pažįstamų kur šiaip kaip side hustle pradėjo appssus vaibkodinti. Žinoma marketingas ir reklama vis tiek bus svarbiausi. Bet įdomu kai gali pats sau mini appsus kurti. Ar ten extensionus naudojamu programų. Įdomu kaip bus toliau.",
+          "Šaltinis": "reddit.com",
+          "Šaltinio rūšis": "el. komunikacija",
+          "Metai": "2026",
+          "Kita metrika": "spalis.",
+          "Pavyzdį pateikė": "Rita M."
+        },
+        "3-ias pavyzdys": {
+          "Pavyzdys": "Geriau jau visiskai zemas vibecoderis, kuris pripazista, kad nesupranta nieko ir vibecodina, nei aukstas susireiksmines programuotojas.",
+          "Šaltinis": "reddit.com",
+          "Šaltinio rūšis": "el. komunikacija",
+          "Metai": "2026",
+          "Kita metrika": "spalis.",
+          "Pavyzdį pateikė": "Rita M."
+        }
+      }
+    }
+  }
+}

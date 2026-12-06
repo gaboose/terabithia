@@ -1,0 +1,39 @@
+{
+  "uuid": "d5a845bd-384b-4dce-b24b-987373377cc6",
+  "header": "suvaibkodinti",
+  "publishedDate": 1796585411364,
+  "details": {
+    "Bendroji informacija": {
+      "Kirčiuotos formos": "suvaibkòdinti, suvaibkòdina, suvaibkòdino",
+      "Rūšis": "naujai skolintos šaknies žodis",
+      "Žodžio klasė": "darinys [hibridas]",
+      "Kalbos dalis": "veiksmažodis",
+      "Kilmė": "anglų, to vibecode.",
+      "Giminiški naujažodžiai": "vaibkoderis, -ė; vaibkodinti",
+      "Pateikta": "2026-12-06"
+    },
+    "Reikšmė ir vartosena": {
+      "Apibrėžtis": "atlikti programavimo darbus, ne rašant programinį kodą, o pateikiant užklausas dirbtiniam intelektui.",
+      "Vartojimo sritys": "kompiuterija, technologijos",
+      "Sąsajos": "vaibkoderis, -ė; vaibkodinti",
+      "Vartosenos pavyzdžiai": {
+        "1-as pavyzdys": {
+          "Pavyzdys": "Ir ten po paskutinių FIA kodo atnaujinimų kurie ryškiai buvo suvaibkodinti teko operatyviai keisti kodą ir visoms komandoms išdalinti flešiukus, kad jos ECU perprogramuotu, nes tai įmanoma tik fiziškai pajungus išorinį kaupiklį, kad visokie totuškos negalėtu kontroliuoti savo klientų variklių.",
+          "Šaltinis": "f-1.lt",
+          "Šaltinio rūšis": "el. komunikacija",
+          "Metai": "2026",
+          "Kita metrika": "10 06.",
+          "Pavyzdį pateikė": "Rita M."
+        },
+        "2-as pavyzdys": {
+          "Pavyzdys": "Suvaibkodinti MVP gali bet kuris žmogus turintis AI ir gebantis promptą parašyti. Problemos prasideda vėliau, kai tie, kurie vaibkodina, neturi žalio supratimo, kaip iš tikrųjų sistemos turi veikti. [...] Suma summarum - suvaibkodinti savo idėjas gali bet kas, bet geram suvaibkodinimui reikia pakankamai daug žinių.",
+          "Šaltinis": "reddit.com",
+          "Šaltinio rūšis": "el. komunikacija",
+          "Metai": "2026",
+          "Kita metrika": "rugsėjis.",
+          "Pavyzdį pateikė": "Rita M."
+        }
+      }
+    }
+  }
+}
