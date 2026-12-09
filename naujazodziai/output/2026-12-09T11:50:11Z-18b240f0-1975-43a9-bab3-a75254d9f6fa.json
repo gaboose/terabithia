@@ -1,0 +1,37 @@
+{
+  "uuid": "18b240f0-1975-43a9-bab3-a75254d9f6fa",
+  "header": "guardrailas",
+  "publishedDate": 1796817011966,
+  "details": {
+    "Bendroji informacija": {
+      "Rūšis": "naujai skolintos šaknies žodis",
+      "Žodžio klasė": "skolinys",
+      "Kalbos dalis": "daiktavardis",
+      "Kilmė": "anglų, guardrail.",
+      "Pateikta": "2026-12-09"
+    },
+    "Reikšmė ir vartosena": {
+      "Apibrėžtis": "apsaugos taisyklė, kuri nurodo, ko dirbtiniam intelektui negalima daryti atliekant užduotis.",
+      "Vartojimo sritys": "kompiuterija",
+      "Sąsajos": "DI; promptas; vaibkodinti",
+      "Vartosenos pavyzdžiai": {
+        "1-as pavyzdys": {
+          "Pavyzdys": "Kam kurtis, jei tokie dalykai yra? Guardrailsai ir visas kitas balaganas. Proxiai su taisyklėmis, litellm. Kažkokius dviračius išradinėjat, kuriat įrankius bele kurt. Issipargiriokit kadanors, ultra vibekoderiai.",
+          "Šaltinis": "facebook.com",
+          "Šaltinio rūšis": "el. komunikacija",
+          "Metai": "2026",
+          "Kita metrika": "lapkritis.",
+          "Pavyzdį pateikė": "Rita M."
+        },
+        "2-as pavyzdys": {
+          "Pavyzdys": "Ar L[...] K[...] [žinomas politologas. – Red. past.] yra pirmas ChatGPT humanoidinis robotas? [temos antraštė]Taip. Grynas chatgpt, žmogus be jokios asmenybės, tiesiog sausų duomenų susistemintojas (su guardrailais).",
+          "Šaltinis": "reddit.com",
+          "Šaltinio rūšis": "el. komunikacija",
+          "Metai": "2026",
+          "Kita metrika": "liepa.",
+          "Pavyzdį pateikė": "Rita M."
+        }
+      }
+    }
+  }
+}
