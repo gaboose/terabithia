@@ -1,0 +1,46 @@
+{
+  "uuid": "9becc1d1-15a9-4015-bc9c-95031b45993e",
+  "header": "misinformuoti",
+  "publishedDate": 1797954394450,
+  "details": {
+    "Bendroji informacija": {
+      "Kirčiuotos formos": "misinformúoti, misinformúoja, misinformãvo",
+      "Rūšis": "naujai skolintos šaknies žodis",
+      "Žodžio klasė": "skolinys",
+      "Kalbos dalis": "veiksmažodis",
+      "Kilmė": "anglų, to misinform.",
+      "Giminiški naujažodžiai": "misinformacija",
+      "Pateikta": "2026-12-22"
+    },
+    "Reikšmė ir vartosena": {
+      "Apibrėžtis": "pateikti klaidinančią informaciją, nesiekiant kam nors pakenkti.",
+      "Vartojimo sritys": "bendroji vartosena",
+      "Sąsajos": "malinformacija; misinformacija",
+      "Vartosenos pavyzdžiai": {
+        "1-as pavyzdys": {
+          "Pavyzdys": "Ka tik pries kelias minutes, tiktoke kazkoks debilas bande sakyti kad baltijos saliu pilieciai yra misinformuoti ir nieko nezinom 💀 tiek daug is kitu saliu sudvabaliu net nesupranta kodel rusija yra bloga.",
+          "Šaltinis": "reddit.com",
+          "Šaltinio rūšis": "el. komunikacija",
+          "Metai": "2021",
+          "Pavyzdį pateikė": "Rita M."
+        },
+        "2-as pavyzdys": {
+          "Pavyzdys": "As neskaitau lietuvos naujienu, bet nenustebciau jei misinformuoja zmones, kad uz Amerika-Israeli butu? Idomu butu suzinoti ar lietuviai mato per propaganda ar aklai tiki.",
+          "Šaltinis": "instagram.com",
+          "Šaltinio rūšis": "el. komunikacija",
+          "Metai": "2026",
+          "Kita metrika": "03 07.",
+          "Pavyzdį pateikė": "Rita M."
+        },
+        "3-ias pavyzdys": {
+          "Pavyzdys": "Nenoriu jūsų misinformuoti [nes teisės klausimai – ne mano sritis].",
+          "Šaltinis": "nuotolinis seminaras.",
+          "Šaltinio rūšis": "sakytinė oficialioji kalba",
+          "Metai": "2026",
+          "Kita metrika": "12 18.",
+          "Pavyzdį pateikė": "Rita M."
+        }
+      }
+    }
+  }
+}
