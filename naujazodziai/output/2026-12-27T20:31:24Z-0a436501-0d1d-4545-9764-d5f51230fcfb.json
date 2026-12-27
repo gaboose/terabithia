@@ -1,0 +1,82 @@
+{
+  "uuid": "0a436501-0d1d-4545-9764-d5f51230fcfb",
+  "header": "smulkialąstelinis, -ė (būdv.)",
+  "publishedDate": 1798403484901,
+  "details": {
+    "Bendroji informacija": {
+      "Kirčiuotė": "nenustatyta",
+      "Rūšis": "naujadaras",
+      "Žodžio klasė": "darinys",
+      "Kalbos dalis": "būdvardis",
+      "Kilmė": "lietuvių",
+      "Giminiški naujažodžiai": "plokščialąstelinis, -ė (būdv.); smulkialąstelis, -ė (būdv.); smulkiaputis, -ė (būdv.); stambialąstelinis, -ė (būdv.)",
+      "Papildoma informacija": "LKŽe yra smulkialąstis, -ė „su smulkiomis ląstelėmis“.",
+      "Duomenų pateikėjai": "pirmoji apie naujažodį pranešė Gita (2022-08-05).",
+      "Pateikta": "2026-12-27"
+    },
+    "Reikšmė ir vartosena": {
+      "Apibrėžtis": "kuris sudarytas iš smulkių ląstelių.",
+      "Vartojimo sritys": "biologija, medicina (sveikata)",
+      "Kiti variantai": "smulkialąstelis, -ė (būdv.)",
+      "Sąsajos": "plokščialąstelinis, -ė (būdv.); stambialąstelinis, -ė (būdv.)",
+      "Vartosenos pavyzdžiai": {
+        "1-as pavyzdys": {
+          "Pavyzdys": "Sergant šio tipo vėžiu plaučių audiniuose nekontroliuojamai pradeda daugintis vėžinės ląstelės. Toks nevaldomas ląstelių augimas greitai plinta arba persikelia į gretimus organus. Išskiriami du plaučių vėžio tipai: nesmulkialąstelinis plaučių vėžys ir smulkialąstelinis plaučių vėžys. [...] Chemoterapinis gydymas. Ši terapija paprastai taikoma smulkialąsteliniam plaučių vėžiui gydyti. Tai yra gydymas vaistais. Chemoterapija tinka naikinti tiek pirminį vėžio židinį, tiek jo metastazes kituose organuose.",
+          "Šaltinis": "delfi.lt (medguru.lt); aut. Solveiga Meženskaitė.",
+          "Šaltinio rūšis": "internetinė žiniasklaida",
+          "Metai": "2015",
+          "Kita metrika": "07 09.",
+          "Pavyzdį pateikė": "Agnė Aleksaitė-Davidavičienė (2026-07-15)."
+        },
+        "2-as pavyzdys": {
+          "Pavyzdys": "2004 m. buvo paskelbta, jog niekada nerūkiusių ir plaučių vėžiu sergančių pacientų dažnis tarp visų plaučių vėžiu sergančių pacientų gali svyruoti tarp 10-15proc. Todėl pasinaudojus 3 JAV gydymo įstaigų duomenų bazėmis buvo atlikta retrospektyvinė plaučių vėžio registro analizė 1990-2013 m. laikotarpiu. Į tyrimą įtraukti 10593 nesmulkialąsteliniu plaučių vėžiu ir 1510 smulkialąsteliniu plaučių vėžiu susirgusių pacientų.",
+          "Šaltinis": "lsveikata.lt",
+          "Šaltinio rūšis": "internetinė žiniasklaida",
+          "Metai": "2017",
+          "Kita metrika": "10 19.",
+          "Pavyzdį pateikė": "Gita (2022-08-05)."
+        },
+        "3-ias pavyzdys": {
+          "Pavyzdys": "Buvo pagalvota apie smulkialąstelinę plaučių karcinomą, kuri gali sukelti ir plaučių uždegimo simptomus ir būtent tokius elektrolitų pakitimus, kaip ir buvo nustatyta pacientui. Jau kitą parą buvo atlikta plaučių kompiuterinė tomografija ir patvirtinta plaučių naviko diagnozė. Nedelsiant paciento būklė aptarta su krūtinės chirurgais, onkologais chemoterapeutais, buvo atlikta bronchoskopija, paimta biopsija - gautas histologinis atsakymas - plaučių smulkialąstelinė karcinoma.",
+          "Šaltinis": "ve.lt",
+          "Šaltinio rūšis": "internetinė žiniasklaida",
+          "Metai": "2019",
+          "Kita metrika": "07 10.",
+          "Pavyzdį pateikė": "Agnė Aleksaitė-Davidavičienė (2026-07-15)."
+        },
+        "4-as pavyzdys": {
+          "Pavyzdys": "Smulkialąstelinis plaučių vėžys. Ši rūšis prasideda plaučiuose esančiose nervų ląstelėse arba hormonus gaminančiose ląstelėse. Terminas „smulkialąstelinis“ siejamas su pro mikroskopą matomų vėžio ląstelių dydžiu ir forma (ląstelės primena avižas). Paprastai ligą sukelia rūkymas. Labai retas atvejis, kad šiuo plaučių vėžiu susirgtų niekada nerūkęs žmogus. Smulkialąstelinis plaučių vėžys dažniausiai išplinta labai anksti.",
+          "Šaltinis": "tv3.lt",
+          "Šaltinio rūšis": "internetinė žiniasklaida",
+          "Metai": "2019",
+          "Kita metrika": "11 03.",
+          "Pavyzdį pateikė": "Agnė Aleksaitė-Davidavičienė (2026-07-15)."
+        },
+        "5-as pavyzdys": {
+          "Pavyzdys": "Minėto naujo tyrimo metu mokslininkai palygino du didelius smulkialąstelinės karcinomos potipius – adenokarcinomą ir žvyninių ląstelių karcinomą. Beveik ketvirtadalį visų plaučių vėžio atvejų sudaro žvyninių ląstelių karcinoma, kurią sunku gydyti.",
+          "Šaltinis": "delfi.lt",
+          "Šaltinio rūšis": "internetinė žiniasklaida",
+          "Metai": "2026",
+          "Kita metrika": "06 01.",
+          "Pavyzdį pateikė": "Agnė Aleksaitė-Davidavičienė (2026-07-15)."
+        },
+        "6-as pavyzdys": {
+          "Pavyzdys": "Smulkialąstelinis plaučių vėžys (SCLC) yra agresyvi plaučių vėžio forma, kuri greitai plinta ir dažnai nustatoma jau pažengusioje stadijoje. Ši liga sudaro apie 10-15 % visų plaučių vėžio atvejų, tačiau dėl savo spartaus progresavimo reikalauja ypatingai greitos ir tikslingos medicininės pagalbos.",
+          "Šaltinis": "topklinikos.lt",
+          "Šaltinio rūšis": "įvairi interneto informacija",
+          "Metai": "2026",
+          "Kita metrika": "liepa (ne vėliau).",
+          "Pavyzdį pateikė": "Agnė Aleksaitė-Davidavičienė (2026-07-15)."
+        },
+        "7-as pavyzdys": {
+          "Pavyzdys": "Topotecan Accord vartojamas gydyti: - kiaušidžių vėžį arba smulkialąstelinį plaučių vėžį, atsinaujinusį po chemoterapijos; [...].",
+          "Šaltinis": "gintarine.lt",
+          "Šaltinio rūšis": "įvairi interneto informacija",
+          "Metai": "2026",
+          "Kita metrika": "liepa (ne vėliau).",
+          "Pavyzdį pateikė": "Agnė Aleksaitė-Davidavičienė (2026-07-15)."
+        }
+      }
+    }
+  }
+}

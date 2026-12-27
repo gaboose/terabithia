@@ -1,0 +1,105 @@
+{
+  "uuid": "d304c3c4-b70e-4ab2-8c5a-2c647dbd5176",
+  "header": "routeris",
+  "publishedDate": 1798403658048,
+  "details": {
+    "Bendroji informacija": {
+      "Kirčiuotos formos": "ròuteris",
+      "Kirčiuotė": "1",
+      "Rūšis": "naujai skolintos šaknies žodis",
+      "Žodžio klasė": "skolinys",
+      "Kalbos dalis": "daiktavardis",
+      "Formos variantai": "rauteris.",
+      "Kilmė": "anglų, router.",
+      "Duomenų pateikėjai": "pirmoji apie naujažodį pranešė Bernadeta Skirgailaitė (2024-08-10).",
+      "Pateikta": "2026-12-27"
+    },
+    "Reikšmė ir vartosena": {
+      "Apibrėžtis": "įrenginys, skirstantis interneto ryšį iš modemo į kitus įrenginius, pvz., kompiuterius, išmaniuosius telefonus.",
+      "Vartojimo sritys": "kompiuterija, technologijos",
+      "Kiti variantai": "kelvedis [norminis (šalutinis)]; maršrutizatorius [norminis]; rūteris [nenorminis]",
+      "Vartosenos pavyzdžiai": {
+        "1-as pavyzdys": {
+          "Pavyzdys": "Nusipirkau rauterį D-Link DIR-300 su tikslu pasidaryti, kad ir ant laptopo būtų internetas (o internets Erdvės). Esmė tame, kad viską kaip ir sujungiu, bet nežinau kokius nustatymus reikia nustatyti ten tam rauterio tinklapyje ttp://192.168.0.1/ kas galėtų padėt?",
+          "Šaltinis": "uzdarbis.lt",
+          "Šaltinio rūšis": "el. komunikacija",
+          "Metai": "2010",
+          "Kita metrika": "03 16.",
+          "Pavyzdį pateikė": "Bernadeta Skirgailaitė (2024-08-10)."
+        },
+        "2-as pavyzdys": {
+          "Pavyzdys": "Bevielis maršrutizatorius (žargoniškai rauteris, nuo angl. router) suteikia galimybę naudotis internetu be tinklo kabelių. Dabar plačiai pradėtas naudoti ne tik įmonėse, organizacijose, bet ir namuose. Nebekainuoja ir 200 Lt, todėl galime drąsiai išbraukti iš prabangių įrenginių sąrašo.",
+          "Šaltinis": "technologijos.lt; aut. Audrius Valinskas.",
+          "Šaltinio rūšis": "internetinė žiniasklaida",
+          "Metai": "2010",
+          "Kita metrika": "04 10.",
+          "Pavyzdį pateikė": "Bernadeta Skirgailaitė (2024-08-10)."
+        },
+        "3-ias pavyzdys": {
+          "Pavyzdys": "Pradžioj nusinešk kompą žemyn ir pastatyk prie routerio, žinosi ar perdanga kažką įtakoja. Jeigu šalia veiks gerai - antena galbūt padės. Dar gali pamėginti kitą kompą/kortą ar kitą routerį (pradžioj be atstumo), gal rasi kur kyla problema ar imtuve ar routeryje.",
+          "Šaltinis": "technologijos.lt",
+          "Šaltinio rūšis": "el. komunikacija",
+          "Metai": "2018",
+          "Kita metrika": "08 09.",
+          "Pavyzdį pateikė": "Bernadeta Skirgailaitė (2024-08-10)."
+        },
+        "4-as pavyzdys": {
+          "Pavyzdys": "Turiu telios interneto laida ateinanti i namo kampa. Laidas ieina i tplink AX50 routeri, ir tada is jo iseina 1 LAN laidas i svetaine. Svetaineje pasijungiau toki pati routeri, susikonfigauravau, kad veiktu WIFI ir LAN portai, taciau prijungus prie jo telios iptv, ji neveikia.",
+          "Šaltinis": "forum.elektronika.lt",
+          "Šaltinio rūšis": "el. komunikacija",
+          "Metai": "2022",
+          "Kita metrika": "04 07.",
+          "Pavyzdį pateikė": "Bernadeta Skirgailaitė (2024-08-10)."
+        },
+        "5-as pavyzdys": {
+          "Pavyzdys": "kuom skirias rauteris nuo modemo? [antraštė] reikia pajungt kad butu internetas namie, gal galit numest kokiu pigesniu modemu rauteriu? ir siaip gal galit paaiskint kodel taip kainuos ju svyruoja nuo 15e tplink iki 200e.",
+          "Šaltinis": "reddit.com",
+          "Šaltinio rūšis": "el. komunikacija",
+          "Metai": "2024",
+          "Kita metrika": "04 02.",
+          "Pavyzdį pateikė": "Bernadeta Skirgailaitė (2024-08-10)."
+        },
+        "6-as pavyzdys": {
+          "Pavyzdys": "Kuo skiriasi modemas nuo routerio? [antraštė] Routeris, kitaip vadinamas maršrutizatoriumi, yra įrenginys, kuris skirsto interneto ryšį iš modemo į įvairius namų tinklo įrenginius, pavyzdžiui, kompiuterius, išmaniuosius telefonus ir planšetinius kompiuterius. Be to, routeris sukuria vietinį tinklą (LAN), leidžiantį šiems įrenginiams bendrauti tarpusavyje be interneto prieigos, pavyzdžiui, spausdinti dokumentus per bendrą spausdintuvą ar dalintis failais. Routeriai taip pat apsaugo jūsų tinklą, nustatydami ugniasienę ir leisdami kurti belaidžio ryšio tinklus su slaptažodžiu, užtikrinant jūsų duomenų saugumą.",
+          "Šaltinis": "kuoskiriasi.lt",
+          "Šaltinio rūšis": "įvairi interneto informacija",
+          "Metai": "2024",
+          "Kita metrika": "04 03.",
+          "Pavyzdį pateikė": "Bernadeta Skirgailaitė (2024-08-10)."
+        },
+        "7-as pavyzdys": {
+          "Pavyzdys": "Geriausi routeriai (maršrutizatoriai) 2024 metais Kad jums būtų dar lengviau išsirinkti routerį, pateikiame geriausius, mūsų manymų, maršrutizatorius, kuriuos galima nusipirkti 2024 metais. Specialiai atrinkome routerius iš skirtingų kainų segmentų, todėl tinkantį variantą galės rasti ir baziniai vartotojai, ir profesionalūs geimeriai. Mūsų manymu, dabar nėra jokios prasmės pirkti routerį, kuris nepalaiko 802.11ac standarto ir 5 GHz dažnio, todėl tokie modeliai nepateko į mūsų sąrašą.",
+          "Šaltinis": "lifehacks.lt; aut. Darius Darko.",
+          "Šaltinio rūšis": "įvairi interneto informacija",
+          "Metai": "2024",
+          "Kita metrika": "07 13.",
+          "Pavyzdį pateikė": "Bernadeta Skirgailaitė (2024-08-10)."
+        },
+        "8-as pavyzdys": {
+          "Pavyzdys": "PRIEIGOS TAŠKAS 4G LTE + ROUTERIS CUDY-LT400 2,4 GHz, 5 GHz, 300 Mbps Pagal 802.11 b/g/n standartą veikiantis belaidis maršruto parinktuvas CUDY-LT400 leidžia dalytis tinklo ryšiu tarp kelių vartotojų srityse, kuriose plinta 3G/4G signalas.",
+          "Šaltinis": "pigu.lt",
+          "Šaltinio rūšis": "įvairi interneto informacija",
+          "Metai": "2024",
+          "Kita metrika": "08 10 (ne vėliau).",
+          "Pavyzdį pateikė": "Bernadeta Skirgailaitė (2024-08-10)."
+        },
+        "9-as pavyzdys": {
+          "Pavyzdys": "TP-LINK rauteris TP-link maršrutizatoriai dėl savo kokybės ir universalumo susilaukia daugybės pirkėjų susidomėjimo, tad jeigu ieškote naujos įrangos, vertėtų iš arčiau susipažinti ir su šiuo variantu. Maršrutizatorius TP-Link TL-WR841N tinka darbui mažose įmonėse ar namuose, tinklo palaikymui.",
+          "Šaltinis": "pigu.lt",
+          "Šaltinio rūšis": "įvairi interneto informacija",
+          "Metai": "2024",
+          "Kita metrika": "08 10 (ne vėliau).",
+          "Pavyzdį pateikė": "Bernadeta Skirgailaitė (2024-08-10)."
+        },
+        "10-as pavyzdys": {
+          "Pavyzdys": "Maršrutizatorius-rauteris, visiškai naujas. WIFI 5GHz -2.4GHz gigabitinis. Komplekte maršrutizatorius, blokelis pajungimo maitinimo, LAN laidas jungti prie kompiuterio, pajungimo instrukcija. Sukonfiguruotas-prijungi prie LAN įvado ir naudojasi.",
+          "Šaltinis": "skelbiu.lt",
+          "Šaltinio rūšis": "el. komunikacija",
+          "Metai": "2024",
+          "Kita metrika": "08 10.",
+          "Pavyzdį pateikė": "Bernadeta Skirgailaitė (2024-08-10)."
+        }
+      }
+    }
+  }
+}
