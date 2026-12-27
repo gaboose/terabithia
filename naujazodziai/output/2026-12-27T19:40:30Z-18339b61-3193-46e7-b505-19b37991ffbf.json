@@ -1,0 +1,66 @@
+{
+  "uuid": "18339b61-3193-46e7-b505-19b37991ffbf",
+  "header": "masmedija",
+  "publishedDate": 1798400430941,
+  "details": {
+    "Bendroji informacija": {
+      "Kirčiuotos formos": "masmèdija",
+      "Kirčiuotė": "1",
+      "Rūšis": "naujai skolintos šaknies žodis",
+      "Žodžio klasė": "skolinys",
+      "Kalbos dalis": "daiktavardis",
+      "Formos variantai": "mass-media; mass media.",
+      "Kilmė": "anglų, mass-media.",
+      "Papildoma informacija": "„Kalbos patarimuose“ (Leksika. Skoliniai. 2005, 2013) pateikta rekomendacija: masmedija, mass media svet. ntk. = žiniasklaida.",
+      "Pateikta": "2026-12-27"
+    },
+    "Reikšmė ir vartosena": {
+      "Apibrėžtis": "visuomenės informavimo priemonių visuma – žiniasklaida.",
+      "Vartojimo sritys": "medijos",
+      "Kodifikacija": "neteiktina",
+      "Varianto statusas": "nenorminis",
+      "Vartosenos pavyzdžiai": {
+        "1-as pavyzdys": {
+          "Pavyzdys": "Per šį laikotarpį nueitas kelias nuo nedidelės šeimai priklausančios kino studijos iki užmojais ir galimybėmis pribloškiančio mass media giganto.",
+          "Šaltinis": "Kalba Vilnius",
+          "Šaltinio rūšis": "spausdintinė žiniasklaida",
+          "Metai": "1998",
+          "Pavyzdį pateikė": "Rita M."
+        },
+        "2-as pavyzdys": {
+          "Pavyzdys": "[…] kaitaliodama mass-media tekstus ir iliustracijas kuria savarankiško, subjektyvaus informacijos interpretavimo galimybių utopiją. […] Kiekviena galia, dvasinė ar monarchinė, o šiuo metu mass-media, kuria atstumo, tvarkos ir simetrijos erdvę.",
+          "Šaltinis": "spausdintinė žiniasklaida",
+          "Šaltinio rūšis": "spausdintinė žiniasklaida",
+          "Metai": "2001",
+          "Kita metrika": "03 15.",
+          "Pavyzdį pateikė": "Rita M."
+        },
+        "3-ias pavyzdys": {
+          "Pavyzdys": "Vakarų pasaulyje meno transformacija į mass media (žiniasklaidos terpė), videoinstaliacijas, performansus ir kitokias sunkiai įvardijamas formas rudeniop suvešėjo ir Vilniuje. […] Mass medios mene [...] jaunas žmogus ras savo gyvenimo atšvaitų.",
+          "Šaltinis": "Veidas",
+          "Šaltinio rūšis": "spausdintinė žiniasklaida",
+          "Metai": "2002",
+          "Kita metrika": "09 19.",
+          "Pavyzdį pateikė": "Rita M."
+        },
+        "4-as pavyzdys": {
+          "Pavyzdys": "Dėl ankstyvų seksualinių santykių kaltinama šiuolaikinė masmedija, begėdiškai propaguojanti seksą. Tačiau naujausi tyrimai rodo, kad mylėtis paauglius skatina noras užmegzti artimesnius tarpusavio santykius ar įgyti tam tikrą socialinį statusą.",
+          "Šaltinis": "kauno.diena.lt",
+          "Šaltinio rūšis": "internetinė žiniasklaida",
+          "Metai": "2006",
+          "Kita metrika": "08 10.",
+          "Pavyzdį pateikė": "Rita M."
+        },
+        "5-as pavyzdys": {
+          "Pavyzdys": "Vytauto Rubavičiaus antrojoje mokslinėje monografi­joje [...] prabyla­ma apie naujus kultūros, visuomenės reiškinius: besaikį vartojimą, gundymą nemirtingumu, meninę transgresi­ją, populiariąją kultūrą, masmedijų industriją (mass media vertalas masmedija sukėlė abejonių, – Lietuvoje jis vartotas prieš kokius trejus metus; tiesa, kroatai būtent masmedija vadina XX a. 3-iojo deš. fenomeną, dabar apimantį daugybę sričių), rinkos ideologiją, globalinius miestus ir jų tinklus.",
+          "Šaltinis": "Literatūra ir menas",
+          "Šaltinio rūšis": "spausdintinė žiniasklaida",
+          "Metai": "2010",
+          "Kita metrika": "02 26.",
+          "Naujažodį pavartojo": "Mindaugas Peleckis",
+          "Pavyzdį pateikė": "Rita M."
+        }
+      }
+    }
+  }
+}

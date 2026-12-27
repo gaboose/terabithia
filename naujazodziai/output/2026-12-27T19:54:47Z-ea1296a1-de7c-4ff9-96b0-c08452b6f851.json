@@ -1,0 +1,66 @@
+{
+  "uuid": "ea1296a1-de7c-4ff9-96b0-c08452b6f851",
+  "header": "haktyvizmas",
+  "publishedDate": 1798401287615,
+  "details": {
+    "Bendroji informacija": {
+      "Kirčiuotos formos": "haktyvi̇̀zmas",
+      "Kirčiuotė": "2",
+      "Rūšis": "naujai skolintos šaknies žodis",
+      "Žodžio klasė": "skolinys",
+      "Kalbos dalis": "daiktavardis",
+      "Kilmė": "anglų, hacktivism.",
+      "Giminiški naujažodžiai": "haktyvistas, -ė",
+      "Duomenų pateikėjai": "pirmoji apie naujažodį pranešė Gita (2026-08-18).",
+      "Pateikta": "2026-12-27"
+    },
+    "Reikšmė ir vartosena": {
+      "Apibrėžtis": "politinis ar pilietinis pasipriešinimas, naudojant kompiuterines priemones.",
+      "Vartojimo sritys": "kompiuterija, politika",
+      "Semantiniai požymiai": "politikos priemonė",
+      "Sąsajos": "haktyvistas, -ė",
+      "Vartosenos pavyzdžiai": {
+        "1-as pavyzdys": {
+          "Pavyzdys": "Anot jo, 2012 m. ir 2013 m. tendencijos – labai skirtingos. 2012 m. kibernetinės atakos piką pasiekė gegužę–birželį. O 2013-ieji prasidėjo audringai, tačiau iki balandžio atakų skaičius po truputį mažėjo ir išliko pastovus iki metų pabaigos. Sumažėjusį bendrą atakų skaičių „Fast Traffic“ specialistai sieja su „haktyvizmo“ apraiškų sumažėjimu. Vadinamieji haktyvistai paprastai puldinėja demokratiją ir žmogaus teises pažeidinėjančias valstybes, organizacijas ir bendroves.",
+          "Šaltinis": "vz.lt, aut. Rima Aukštuolytė.",
+          "Šaltinio rūšis": "internetinė žiniasklaida",
+          "Metai": "2014",
+          "Kita metrika": "01 30.",
+          "Pavyzdį pateikė": "Agnė Aleksaitė-Davidavičienė (2026-12-07)."
+        },
+        "2-as pavyzdys": {
+          "Pavyzdys": "„Haktyvizmas“ (iš hakerių ir aktyvizmo) – internetinis judėjimas, juo užsiima vadinamieji haktyvistai, paprastai puldinėja demokratiją ir žmogaus teises pažeidinėjančias valstybes, organizacijas ir bendroves.",
+          "Šaltinis": "codeacademy.lt",
+          "Šaltinio rūšis": "įvairi interneto informacija",
+          "Metai": "2017",
+          "Kita metrika": "11 08.",
+          "Pavyzdį pateikė": "Agnė Aleksaitė-Davidavičienė (2026-12-07)."
+        },
+        "3-ias pavyzdys": {
+          "Pavyzdys": "– Kas tuomet yra haktyvizmas (angl. hacktivism) – taikaus pasipriešinimo būdas ar karo ginklas? – Apskritai jis gali svyruoti nuo taikaus pasipriešinimo iki karo. Nors tam, kad jis galėtų būti vadinamas ginklu, reikėtų būti labai organizuotam ir turėti didelius išteklius. Mes manome, kad haktyvizmas yra mažiausiai smurtinis ginklas, jei kalbame apie riziką nukentėti taikiems gyventojams.",
+          "Šaltinis": "lrt.lt, aut. Jurga Bakaitė.",
+          "Šaltinio rūšis": "internetinė žiniasklaida",
+          "Metai": "2021",
+          "Kita metrika": "02 23.",
+          "Pavyzdį pateikė": "Agnė Aleksaitė-Davidavičienė (2026-12-07)."
+        },
+        "4-as pavyzdys": {
+          "Pavyzdys": "Haktyvizmas (terminas, sudarytas iš „hakerių“ ir „aktyvizmo“) – tai veikla, kurioje pasitelkus skaitmenines priemones ir kompiuterių tinklus, siekiama įvairių tikslų. Ši veikla gali apimti protestus, aktyvizmą ar pilietinį nepaklusnumą – ir tai jokiu būdu nėra vien kompiuteriniai įsilaužimai ar kita agresyvi skaitmeninė veikla: kaip pamatysime iš šio straipsnio herojų, haktyvistais gali būti ir jokių specialių kompiuterinių žinių neturinti pradinių klasių mokytoja, ir reklamos specialistas, ir kiti.",
+          "Šaltinis": "lrytas.lt",
+          "Šaltinio rūšis": "internetinė žiniasklaida",
+          "Metai": "2022",
+          "Kita metrika": "03 16.",
+          "Pavyzdį pateikė": "Agnė Aleksaitė-Davidavičienė (2026-12-07)."
+        },
+        "5-as pavyzdys": {
+          "Pavyzdys": "„Haktyvizmas – tai judėjimas, kur susiburia žmonės, siekdami kažkokių politinių tikslų. Pavyzdžiai galėtų būti „Anonymous“, šiais laikais populiarus yra „Cyber Partisans“ judėjimas arba ukrainiečių „IT Army of Ukraine“, iš Rytų pusės ateina „Killnet“. Tai yra organizacijos arba judėjimai, kurie bando pasiekti kažkokius tikslus – politinius, prieš karą, dabar vyksta protestai ir moterų judėjimai Irane, ten jie remia moterų judėjimus, bando diskredituoti Irano politikus“, – teigė kibernetinio saugumo specialistas.",
+          "Šaltinis": "lrt.lt",
+          "Šaltinio rūšis": "internetinė žiniasklaida",
+          "Metai": "2022",
+          "Kita metrika": "10 14.",
+          "Pavyzdį pateikė": "Gita (2026-08-18)."
+        }
+      }
+    }
+  }
+}

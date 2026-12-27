@@ -1,0 +1,51 @@
+{
+  "uuid": "dfb202de-bcb9-4064-81fe-4926d23692e0",
+  "header": "vėliniai",
+  "publishedDate": 1798399693992,
+  "details": {
+    "Bendroji informacija": {
+      "Kirčiuotos formos": "vėliniai̇̃",
+      "Kirčiuotė": "3a",
+      "Rūšis": "naujadaras",
+      "Žodžio klasė": "darinys",
+      "Kalbos dalis": "daiktavardis",
+      "Kilmė": "lietuvių",
+      "Giminiški naujažodžiai": "vėlinukai",
+      "Papildoma informacija": "„Lietuvių kalbos žodyne“ (LKŽe) yra žodis vėlinys „iš vilnų nuveltas koks daiktas“.",
+      "Pateikta": "2026-12-27"
+    },
+    "Reikšmė ir vartosena": {
+      "Apibrėžtis": "pagal afrikietišką madą į virvutes suvelti ar virvutėmis susukti plaukai.",
+      "Pastabos vartotojams": "galimas lietuviškas skolinio dredai (dredlokai) atitikmuo greta mažybinės formos vėlinukai.",
+      "Vartojimo sritys": "gyvenimo būdas (stilius)",
+      "Kiti variantai": "dredai [norminis (lygiavertis)]; vėlinukai [norminis (lygiavertis)]; veltūnai [norminis (lygiavertis)]",
+      "Sąsajos": "dredistas, -ė; dreduočius; dreduotas, -a; dreduoti",
+      "Vartosenos pavyzdžiai": {
+        "1-as pavyzdys": {
+          "Pavyzdys": "Palanki vieta utėlėms veistis – afrikietiškos kasytės – vėliniai. Šitaip sutvarkytus plaukus vaikai retai šukuoja, rečiau plauna.",
+          "Šaltinis": "Lietuvos rytas",
+          "Šaltinio rūšis": "spausdintinė žiniasklaida",
+          "Metai": "2007",
+          "Kita metrika": "02 26.",
+          "Pavyzdį pateikė": "Rita M."
+        },
+        "2-as pavyzdys": {
+          "Pavyzdys": "Kartą per dieną visi kaliniai susirenka prie bendro pietų stalo: tiek vyras su „iPod“, pavogęs iš muziejaus du ekspresionisto Edvardo Muncho paveikslus, tiek [...] vėlinių šukuosena pasipuošęs vaikinas.",
+          "Šaltinis": "Lietuvos rytas",
+          "Šaltinio rūšis": "spausdintinė žiniasklaida",
+          "Metai": "2011",
+          "Kita metrika": "02 19.",
+          "Pavyzdį pateikė": "Rita M."
+        },
+        "3-ias pavyzdys": {
+          "Pavyzdys": "Kai pasidariau vėlinius, džiaugiausi neilgai – giminaičiai man davė 200 litų, kad juos nusikirpčiau. Nusikirpau trumpai, bet pakaušyje pasilikau ilgesnius plaukus, kuriuos sukeldavau į viršų“, – pasakojo tauragiškis.",
+          "Šaltinis": "Lietuvos rytas",
+          "Šaltinio rūšis": "spausdintinė žiniasklaida",
+          "Metai": "2028",
+          "Kita metrika": "06 19.",
+          "Pavyzdį pateikė": "Rita M."
+        }
+      }
+    }
+  }
+}

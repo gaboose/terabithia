@@ -1,0 +1,65 @@
+{
+  "uuid": "48ebbaeb-fa80-4ee2-977b-186b8cae4aba",
+  "header": "mikroautomobilis",
+  "publishedDate": 1798401378908,
+  "details": {
+    "Bendroji informacija": {
+      "Kirčiuotos formos": "mikroautomobi̇̀lis",
+      "Kirčiuotė": "2",
+      "Rūšis": "naujai skolintos šaknies žodis",
+      "Žodžio klasė": "darinys [vertinys]",
+      "Kalbos dalis": "daiktavardis",
+      "Kilmė": "anglų, microcar.",
+      "Giminiški naujažodžiai": "mikrius",
+      "Duomenų pateikėjai": "pirmoji apie naujažodį pranešė Gita (2024-06-30).",
+      "Pateikta": "2026-12-27"
+    },
+    "Reikšmė ir vartosena": {
+      "Apibrėžtis": "itin mažas automoblis paprastai skirtas 1–2 žmonėms.",
+      "Vartojimo sritys": "transportas",
+      "Sąsajos": "mikrius; mikroautobusas",
+      "Vartosenos pavyzdžiai": {
+        "1-as pavyzdys": {
+          "Pavyzdys": "Gamybiniai Messerschmitt pajėgumai turėjo būti kaip nors panaudoti, todėl kompanija ėmėsi gaminti mikroautomobilį. Apie KR175 ir KR200 kada nors papasakosime atskirai, tačiau tai buvo dviviečiai mikroautomobiliai, kuriuose keleivis sėdėjo už vairuotojo. Dėl to šie modeliai buvo gana siauri. Messerschmitt siekė sumažinti šių automobilių kainą, o kartu ir priminti apie savo didingą istoriją, todėl vietoj durelių buvo pasirinktas vientisas į šoną atsidarantis gaubtas. Jį sudarė visi automobilio stiklai bei stogas.",
+          "Šaltinis": "nodum.lt",
+          "Šaltinio rūšis": "įvairi interneto informacija",
+          "Metai": "2018",
+          "Kita metrika": "03 28.",
+          "Pavyzdį pateikė": "Rita M."
+        },
+        "2-as pavyzdys": {
+          "Pavyzdys": "Elektrinių mikroautomobilių rinka turi vis daugiau žaidėjų. Visai neseniai rašėme, kaip ispanų paspirtukų gamintojas „Silence“ ketina pasiūlyti mažytį elektrinį S04, bet tokius tylius mažus automobilius gamina ne viena kompanija.",
+          "Šaltinis": "lrytas.lt",
+          "Šaltinio rūšis": "internetinė žiniasklaida",
+          "Metai": "2021",
+          "Kita metrika": "12 10.",
+          "Pavyzdį pateikė": "Rita M."
+        },
+        "3-ias pavyzdys": {
+          "Pavyzdys": "Urbanistinis mobilumas: ar Lietuvoje yra vietos mikroautomobiliams? [antraštė] „Vakarų pasaulyje tokie automobiliai turi prasmę, nes ten daug didmiesčių, kurie statyti dar iki atsirandant automobiliams. Keliautojai tikrai žinos, kokio pločio tenykštės gatvės ir kiek vietos yra automobiliui pastatyti. Taigi su „Citroën Ami“ ten gyventi tikrai lengviau ir patogiau nei su kokiu „Volvo XC90“. Pats gyvendamas kokiame Europos traukos centre mielai rinkčiausi mikroautomobilį kasdienėms kelionėms, bet pas mus jie nėra populiarūs, nes gyvename plačiai. Juk nėra jokio skirtumo, su kokiu automobiliu traukti į Vilniaus centrą – „Volkswagen Up!“ ar E klasės „Mercedes“. Vokiečių gatvėje apstu didelių „Bentley“ ir jie neišlenda iš parkavimo vietų, nes jos – plačios“, – kultūrinius skirtumus, dėl kurių Lietuvoje nėra mikroautomobilių rinkos, dėsto „Autoplius.lt“ komunikacijos specialistas Gintenis Dauparas.",
+          "Šaltinis": "lrt.lt",
+          "Šaltinio rūšis": "internetinė žiniasklaida",
+          "Metai": "2024",
+          "Kita metrika": "06 30.",
+          "Pavyzdį pateikė": "Gita (2024-06-30)."
+        },
+        "4-as pavyzdys": {
+          "Pavyzdys": "Į Lietuvos miestų gatves vis dažniau išrieda mopedai, keturračiai ir mikroautomobiliai. Juos vairuoja ne tik suaugusieji, bet ir 15 ar 16 metų paaugliai, kurie, įgiję teisę vairuoti AM ar B1 kategorijų transportą, tampa pilnateisiais eismo dalyviais. [...] Šiek tiek galingesni mikroautomobiliai tampa prieinami vairuoti nuo 16 metų, įgijus B1 kategorijos pažymėjimą. [...] Dėl mažo svorio šios transporto priemonės reikalauja ypatingo atsargumo posūkiuose. Jei greitis per didelis, o manevras – staigus, apvirtimo rizika tampa labai reali“, – pasakoja instruktorius.",
+          "Šaltinis": "15min.lt",
+          "Šaltinio rūšis": "internetinė žiniasklaida",
+          "Metai": "2025",
+          "Kita metrika": "04 14.",
+          "Pavyzdį pateikė": "Rita M."
+        },
+        "5-as pavyzdys": {
+          "Pavyzdys": "Gegužės 4 d. Kauno Taikos pr. veikiančio prekybos centro aikštelėje kaunietis pamatė neįprastą vaizdelį – mergina buvo uždaryta mikroautomobilio bagažinėje. Jis iškvietė policiją.",
+          "Šaltinis": "15min.lt",
+          "Šaltinio rūšis": "internetinė žiniasklaida",
+          "Metai": "2026",
+          "Kita metrika": "05 26.",
+          "Pavyzdį pateikė": "Rita M."
+        }
+      }
+    }
+  }
+}

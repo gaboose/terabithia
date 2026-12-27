@@ -1,0 +1,80 @@
+{
+  "uuid": "784f3ebc-6d24-4877-bfb0-0f798ddb1ac1",
+  "header": "endoprotezuoti",
+  "publishedDate": 1798400696427,
+  "details": {
+    "Bendroji informacija": {
+      "Kirčiuotos formos": "endoprotezúoti, endoprotezúoja, endoprotezãvo",
+      "Rūšis": "naujai skolintos šaknies žodis",
+      "Žodžio klasė": "darinys [hibridas]",
+      "Kalbos dalis": "veiksmažodis",
+      "Kilmė": "lietuvių, < endoprotezas; plg. anglų k. endoprosthesis.",
+      "Giminiški naujažodžiai": "endoprotezavimas",
+      "Papildoma informacija": "LKŽ papildymų kartotekoje yra tik endoprotezas („Mokslas ir gyvenimas“, 1964).",
+      "Duomenų pateikėjai": "pirmoji apie naujažodį pranešė Gita (2021-02-18).",
+      "Pateikta": "2026-12-27"
+    },
+    "Reikšmė ir vartosena": {
+      "Apibrėžtis": "pakeisti sąnarį dirbtiniu implantu.",
+      "Vartojimo sritys": "medicina (sveikata)",
+      "Vartosenos pavyzdžiai": {
+        "1-as pavyzdys": {
+          "Pavyzdys": "[...] Gyvenu su liga, privalau draugauti su ja – nei išmesi, nei pamesi jos. Ir taip jau kelintą dešimtį metų gyvenu lyg ant bėgių, nes nežinau, kada pervažiuos ar partrenks nelemtoji liga, visam likusiam gyvenimui paguldydama į patalą, – pasakojo moteris. Į pagalbą ligoniams – endoprotezavimas Pernai šiai moteriai medikai endoprotezavo (keitė) kelio sąnarį. Sudėtingą operaciją atliko Vilniuje, nes Tauragėje tuomet tokios operacijos nebuvo atliekamos. – Operacijos eilėje teko laukti beveik trejus metus.",
+          "Šaltinis": "kurjeris.lt",
+          "Šaltinio rūšis": "įvairi interneto informacija",
+          "Metai": "2009",
+          "Kita metrika": "09 10.",
+          "Pavyzdį pateikė": "Bernadeta Skirgailaitė (2024-08-02)."
+        },
+        "2-as pavyzdys": {
+          "Pavyzdys": "Mums tenka endoprotezuoti pacientus ir vyresnius nei 85 metų, jeigu bendra jų sveikatos būklė tai leidžia. Nei gydytojai, nei pacientai negalime nuspręsti, kiek žmogui, besiskundžiančiam sąnarių skausmais, liko gyventi ir kokios kokybės gyvenimą jie nori gyventi toliau. Man teko operuoti vyresnius nei 85 metų pacientus, kuriems buvo pakeisti abu kelio sąnariai. Kai kurie jau sulaukę 90 ar 95 metų ir vis dar puikiai vaikšto.",
+          "Šaltinis": "lrytas.lt (ELTA).",
+          "Šaltinio rūšis": "internetinė žiniasklaida",
+          "Metai": "2010",
+          "Kita metrika": "10 29.",
+          "Pavyzdį pateikė": "Gita (2021-02-18)."
+        },
+        "3-ias pavyzdys": {
+          "Pavyzdys": "[...] Daugiau kaip prieš du dešimtmečius autoįvykyje smarkiai sutrenkiau kelio sąnarį. Šiuo metu yra diagnozuota apatinio ir viršutinio kaulų kremzlių sunykimas. Kiek ilgai tarnautų endoprotezuotas sąnarys? Darbas sėdimas.",
+          "Šaltinis": "vlmedicina.lt",
+          "Šaltinio rūšis": "įvairi interneto informacija",
+          "Metai": "2015",
+          "Kita metrika": "05 14.",
+          "Pavyzdį pateikė": "Bernadeta Skirgailaitė (2024-08-02)."
+        },
+        "4-as pavyzdys": {
+          "Pavyzdys": "VLK duomenimis, ligoniams klubo sąnario endoprotezavimo operacijos vidutiniškai tenka laukti 16 mėnesių. Ilgesnės eilės yra tik Respublikinėje Vilniaus universitetinėje ligoninėje, kur pacientai tokių operacijų laukia 17 mėnesių. Kitur jos gerokai trumpesnės. Vos porą mėnesių tenka laukti Jonavos ligoninėje, kur klubo sąnarius endoprotezuoja laikinai nuo pareigų nušalintas Panevėžio ligoninės direktorius I[...] D[...].",
+          "Šaltinis": "sekunde.lt",
+          "Šaltinio rūšis": "internetinė žiniasklaida",
+          "Metai": "2015",
+          "Kita metrika": "08 25.",
+          "Pavyzdį pateikė": "Bernadeta Skirgailaitė (2024-08-02)."
+        },
+        "5-as pavyzdys": {
+          "Pavyzdys": "„Niekada ne per vėlu endoprotezuoti pažeistą sąnarį. Gali būti tik techniškai lengvesnių ar sudėtingesnių sprendimų, tačiau nepataisomų situacijų nebūna,“ – įsitikinęs Vitoldas Jurkevičius, „ORTO klinikos“ gydytojas, ortopedas traumatologas.",
+          "Šaltinis": "lrytas.lt",
+          "Šaltinio rūšis": "internetinė žiniasklaida",
+          "Metai": "2023",
+          "Kita metrika": "07 05.",
+          "Pavyzdį pateikė": "Bernadeta Skirgailaitė (2024-08-02)."
+        },
+        "6-as pavyzdys": {
+          "Pavyzdys": "Kelio sąnario operacija – išeitis jaunesniems, kai endoprotezuoti dar per anksti [antraštė] Specialistas pastebi, kad anksčiau dėl kelio sąnario nusidėvėjimo simptomų dažniausiai kreipdavosi 50-60 metų amžiaus pacientai, tačiau pastaruoju metu nuo artrozės kenčia vis jaunesni, fiziškai aktyvūs žmonės. Neretam šios ligos simptomai pasireiškia jau sulaukus 40-ties metų.",
+          "Šaltinis": "lrt.lt",
+          "Šaltinio rūšis": "internetinė žiniasklaida",
+          "Metai": "2023",
+          "Kita metrika": "11 07.",
+          "Pavyzdį pateikė": "Bernadeta Skirgailaitė (2024-08-02)."
+        },
+        "7-as pavyzdys": {
+          "Pavyzdys": "Nuo šių metų gegužės 1-osios pacientų, kuriems reikia endoprotezuoti sąnarius, laukia keli svarbūs pokyčiai. Naikinama nuostata, kad vyresni nei 65 metų žmonės negali būti įtraukiami į eilę gauti mechaninio tvirtinimo klubo sąnario endoprotezų. Taip pat atsiranda galimybė pacientams, norintiems įsigyti endoprotezus savo lėšomis, pasirinkti kokybės reikalavimus atitinkančias priemones iš gydymo įstaigos siūlomų variantų.",
+          "Šaltinis": "ligoniukasa.lrv.lt",
+          "Šaltinio rūšis": "įvairi interneto informacija",
+          "Metai": "2024",
+          "Kita metrika": "02 15.",
+          "Pavyzdį pateikė": "Bernadeta Skirgailaitė (2024-08-02)."
+        }
+      }
+    }
+  }
+}

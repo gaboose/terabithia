@@ -1,0 +1,43 @@
+{
+  "uuid": "f1b8026d-bd86-4dc4-a597-b654cdafd18f",
+  "header": "PC",
+  "publishedDate": 1798399314390,
+  "details": {
+    "Bendroji informacija": {
+      "Rūšis": "naujai skolinta santrumpa",
+      "Kalbos dalis": "nėra",
+      "Kilmė": "anglų, PC < personal computer.",
+      "Pateikta": "2026-12-27"
+    },
+    "Reikšmė ir vartosena": {
+      "Apibrėžtis": "asmeninis kompiuteris.",
+      "Vartojimo sritys": "kompiuterija",
+      "Vartosenos pavyzdžiai": {
+        "1-as pavyzdys": {
+          "Pavyzdys": "Turbut PC nepavelka Vistos ar 7 delto ir nemegsti.",
+          "Šaltinis": "miestai.net",
+          "Šaltinio rūšis": "el. komunikacija",
+          "Metai": "2010",
+          "Kita metrika": "01 22.",
+          "Pavyzdį pateikė": "Rita M."
+        },
+        "2-as pavyzdys": {
+          "Pavyzdys": "Parduodamas žaidimams, mokslams, darbui PC. [...] Kompiuteris, greitas, gerai aušinamas, pilnai paruoštas naujam vartotojui.",
+          "Šaltinis": "skelbiu.lt",
+          "Šaltinio rūšis": "el. komunikacija",
+          "Metai": "2026",
+          "Kita metrika": "liepa (ne vėliau).",
+          "Pavyzdį pateikė": "Agnė Aleksaitė-Davidavičienė (2026-07-15)."
+        },
+        "3-ias pavyzdys": {
+          "Pavyzdys": "Taisome visų gamintojų nešiojamus kompiuterius, stancionarius PC ir Apple Macbook.",
+          "Šaltinis": "skelbiu.lt",
+          "Šaltinio rūšis": "el. komunikacija",
+          "Metai": "2026",
+          "Kita metrika": "liepa (ne vėliau).",
+          "Pavyzdį pateikė": "Agnė Aleksaitė-Davidavičienė (2026-07-15)."
+        }
+      }
+    }
+  }
+}

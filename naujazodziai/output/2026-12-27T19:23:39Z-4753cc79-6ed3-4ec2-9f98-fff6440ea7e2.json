@@ -1,0 +1,59 @@
+{
+  "uuid": "4753cc79-6ed3-4ec2-9f98-fff6440ea7e2",
+  "header": "PC",
+  "publishedDate": 1798399419431,
+  "details": {
+    "Bendroji informacija": {
+      "Rūšis": "naujai sukurta santrumpa",
+      "Kalbos dalis": "nėra",
+      "Kilmė": "lietuvių, < prekybos centras.",
+      "Pateikta": "2026-12-27"
+    },
+    "Reikšmė ir vartosena": {
+      "Apibrėžtis": "prekybos centras.",
+      "Vartojimo sritys": "aplinka, verslas",
+      "Vartosenos pavyzdžiai": {
+        "1-as pavyzdys": {
+          "Pavyzdys": "\"H&M\" parduotuvė PC \"Gedimino 9\" [antraštė]",
+          "Šaltinis": "delfi.lt",
+          "Šaltinio rūšis": "internetinė žiniasklaida",
+          "Metai": "2014",
+          "Kita metrika": "03 28.",
+          "Pavyzdį pateikė": "Rita M."
+        },
+        "2-as pavyzdys": {
+          "Pavyzdys": "Be prekybos erdvių, PC „Pikas“ išsiskirs sporto ir sveikatingumo zonomis: čia duris atvers anksčiau jau minėtas „Lemon Gym“ sporto klubas, pilateso studija „Pink Pilates“, fizinės terapijos paslaugos ir vaikų sveikatos klinika „Mama, Aš Sergu“. Taip pat centre planuojama didžiausia Baltijos šalyse laipiojimo erdvė „Montis Magia“, kuri užims kelis aukštus ir suteiks daug aktyvaus laisvalaikio galimybių.",
+          "Šaltinis": "madeinvilnius.lt",
+          "Šaltinio rūšis": "įvairi interneto informacija",
+          "Metai": "2026",
+          "Kita metrika": "01 08.",
+          "Pavyzdį pateikė": "Agnė Aleksaitė-Davidavičienė (2026-07-15)."
+        },
+        "3-ias pavyzdys": {
+          "Pavyzdys": "PC Europa [antraštė] Prekybos centras draugiškas gyvūnams – jie gali su jumis lankytis bendrose erdvėse, taip pat atskirose prekių ir paslaugų vietose, tačiau prašome atsižvelgti ir į kiekvienos parduotuvės individualų ženklinimą ir taisykles.",
+          "Šaltinis": "draugiskigyvunams.lt",
+          "Šaltinio rūšis": "įvairi interneto informacija",
+          "Metai": "2026",
+          "Kita metrika": "birželis (ne vėliau).",
+          "Pavyzdį pateikė": "Rita M."
+        },
+        "4-as pavyzdys": {
+          "Pavyzdys": "Palikite automobilį patogiai ir saugiai PC „Pikas“ požeminiame parkinge.",
+          "Šaltinis": "pcpikas.lt",
+          "Šaltinio rūšis": "įvairi interneto informacija",
+          "Metai": "2026",
+          "Kita metrika": "birželis (ne vėliau).",
+          "Pavyzdį pateikė": "Rita M."
+        },
+        "5-as pavyzdys": {
+          "Pavyzdys": "PC Europa [antraštė] PC „Europa“ atidarytas 2004 m., jo erdvėse įsikūrusios drabužių parduotuvės, restoranai ir kavinės, teikiamos įvairios paslaugos: drabužių valymas, galanterijos taisymas ir kt.",
+          "Šaltinis": "delfi.lt",
+          "Šaltinio rūšis": "internetinė žiniasklaida",
+          "Metai": "2026",
+          "Kita metrika": "liepa (ne vėliau).",
+          "Pavyzdį pateikė": "Agnė Aleksaitė-Davidavičienė (2026-07-15)."
+        }
+      }
+    }
+  }
+}
