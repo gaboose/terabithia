@@ -1,0 +1,67 @@
+{
+  "uuid": "b8986d06-1fa2-465c-b2a2-6bb4dd6c1191",
+  "header": "larpinimas",
+  "publishedDate": 1798407243767,
+  "details": {
+    "Bendroji informacija": {
+      "Kirčiuotos formos": "lárpinimas",
+      "Kirčiuotė": "1",
+      "Rūšis": "naujai skolintos šaknies žodis",
+      "Žodžio klasė": "darinys [hibridas]",
+      "Kalbos dalis": "daiktavardis",
+      "Formos variantai": "LARPinimas.",
+      "Kilmė": "anglų, lietuvių k. < larpinti < anglų k. to larp < LARP < Live Action Role Playing.",
+      "Giminiški naujažodžiai": "larpas; larpas, -ė; larperis, -ė; larpinti",
+      "Duomenų pateikėjai": "pirmoji apie naujažodį pranešė duomenyno lankytoja (2026-12-16).",
+      "Pateikta": "2026-12-27"
+    },
+    "Reikšmė ir vartosena": {
+      "Apibrėžtis": "1) gyvo veiksmo vaidmenų žaidimas; 2) įsijautimas į kokį nors vaidmenį, apsimetimas kuo nors.",
+      "Vartojimo sritys": "bendroji vartosena, laisvalaikis",
+      "Funkciniai atspalviai": "žargonybė",
+      "Sąsajos": "larpas; larpas, -ė; larperis, -ė; larpinti",
+      "Vartosenos pavyzdžiai": {
+        "1-as pavyzdys": {
+          "Pavyzdys": "Tada as nelabai supratau ka reiskia \"larp su airsoft elementais\" be larperiu. Airsofteriu \"larpinimas\" yra abejotinas dalykas (patys zinot) ir nora dalyvauti kol kas rodo tik jie, todel tikriausiai tai bus airsoftas su larpo elementais.",
+          "Šaltinis": "fantastika.lt/forumas",
+          "Šaltinio rūšis": "el. komunikacija",
+          "Metai": "2013",
+          "Kita metrika": "03 15.",
+          "Pavyzdį pateikė": "Rita M."
+        },
+        "2-as pavyzdys": {
+          "Pavyzdys": "Didelis dėkui organizatoriams už puikų žaidimą, senai nebuvau taip įsijautęs į LARPinimą.",
+          "Šaltinis": "airsoftgun.lt",
+          "Šaltinio rūšis": "el. komunikacija",
+          "Metai": "2015",
+          "Kita metrika": "09 14.",
+          "Pavyzdį pateikė": "Rita M."
+        },
+        "3-ias pavyzdys": {
+          "Pavyzdys": "Vis dėlto nuskurusios tapatybės politikos aptarinėjimas nebekelia jokio produktyvaus akstino, ypač, kai pastebimos įdomesnės jos mutacijos – politika virsta LARPinimu. LARP – live action role-playing game – žaidimas pasiskirstant rolėmis, tačiau, priešingai, nei virtualioje RPG videožaidimų erdvėje, čia tai atliekama gyvai – fiziškai įsikūnijant į veikėjus. Simuliuojami ne tik vaidmenys, bet ir aplinka, reikalinga žaidimui – realus pasaulis ima reprezentuoti įsivaizduojamybės projektuojamą fikciją. Kitaip tariant, LARPinimas tau sutveria ne tik veikėją ir avatarą, į kurį tu įsijauti, bet ir erdvę, kurios išmatavimuose ima funkcionuoti tavasis personažas.",
+          "Šaltinis": "nyksmografija.wordpress.com",
+          "Šaltinio rūšis": "tinklaraštis",
+          "Metai": "2021",
+          "Kita metrika": "05 31.",
+          "Pavyzdį pateikė": "duomenyno lankytoja (2026-12-16)."
+        },
+        "4-as pavyzdys": {
+          "Pavyzdys": "Ko aš visiškai negerbiu – tai tų, kurių galvose košė. Kurie laikosi tarpusavyje nesuderinamų, jokios logikos neturinčių pažiūrų. [...]Bet gi visam cosplay'inimui ir LARPinimui (persirenginėjimui ir išgalvotų personažų vaidinimui) turi būti ribos!",
+          "Šaltinis": "neviernastamosius.wordpress.com",
+          "Šaltinio rūšis": "tinklaraštis",
+          "Metai": "2026",
+          "Kita metrika": "05 11.",
+          "Pavyzdį pateikė": "Rita M."
+        },
+        "5-as pavyzdys": {
+          "Pavyzdys": "Tokie senoviniai nusistatymai greitai dingsta, kai reikia bachūrams susirasti paną, nes pamato, kad šitas pseudoalfa larpinimas nepaeina su čiolėm, ir po to kažkaip dašunta, kad gal biškį šūdus tuose podkastuose šneka.",
+          "Šaltinis": "reddit.com",
+          "Šaltinio rūšis": "el. komunikacija",
+          "Metai": "2026",
+          "Kita metrika": "lapkritis.",
+          "Pavyzdį pateikė": "Rita M."
+        }
+      }
+    }
+  }
+}
