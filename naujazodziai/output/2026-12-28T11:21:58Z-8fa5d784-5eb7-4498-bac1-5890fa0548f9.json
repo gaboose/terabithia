@@ -1,0 +1,63 @@
+{
+  "uuid": "8fa5d784-5eb7-4498-bac1-5890fa0548f9",
+  "header": "ikisutartinis, -ė (būdv.)",
+  "publishedDate": 1798456918162,
+  "details": {
+    "Bendroji informacija": {
+      "Kirčiuotos formos": "ikisutarti̇̀nis, ikisutarti̇̀nė",
+      "Kirčiuotė": "2",
+      "Rūšis": "naujadaras",
+      "Žodžio klasė": "darinys",
+      "Kalbos dalis": "būdvardis",
+      "Kilmė": "lietuvių",
+      "Duomenų pateikėjai": "pirmoji apie naujažodį pranešė Gita (2026-12-21).",
+      "Pateikta": "2026-12-28"
+    },
+    "Reikšmė ir vartosena": {
+      "Apibrėžtis": "kuris veikia ar galioja iki pasirašant sutartį.",
+      "Vartojimo sritys": "teisė (teisėtvarka)",
+      "Vartosenos pavyzdžiai": {
+        "1-as pavyzdys": {
+          "Pavyzdys": "Atsakovė, ieškovės įsitikinimu, pažeidė pareigą elgtis sąžiningai ikisutartiniuose santykiuose, bendro pobūdžio pareigą elgtis atidžiai ir rūpestingai, oferento įsipareigojimą būti sutarties saistomam ir įsipareigojančiam akcepto atveju.",
+          "Šaltinis": "klausk.vpt.lt",
+          "Šaltinio rūšis": "įvairi interneto informacija",
+          "Metai": "2020",
+          "Kita metrika": "04 20.",
+          "Pavyzdį pateikė": "Rita M."
+        },
+        "2-as pavyzdys": {
+          "Pavyzdys": "Tokiais atvejais, kai perkamas dar nepradėtas statyti ar jau statomas būstas, paprastai NT vystytojai su pirkėjais sudaro ikisutartinio pobūdžio sutartis, vadinamas „preliminariosiomis“, „rezervavimo“, „statybos“ ar kitaip pavadintas sutartis, kurios visos priskiriamos ikisutartiniams teisiniams santykiams. Visoms šioms sutartims būdingas bruožas – kad tokios sutartys paprastai negali būti reikalaujamos įvykdyti natūra, todėl net sudaręs su nekilnojamojo turto vystytoju preliminariąją sutartį, potencialus būsto pirkėjas negali priversti nekilnojamojo turto vystytojo pasirašyti su juo pagrindinę būsto pirkimo pardavimo sutartį, pagal kurią pirkėjas įgytų statomo būsto nuosavybės teisę.",
+          "Šaltinis": "15min.lt, aut. Viktorija Karsokaitė.",
+          "Šaltinio rūšis": "internetinė žiniasklaida",
+          "Metai": "2021",
+          "Kita metrika": "09 30.",
+          "Pavyzdį pateikė": "Gita (2026-12-21)."
+        },
+        "3-ias pavyzdys": {
+          "Pavyzdys": "Keli pagrindiniai patarimai, kurie gali būti aktualūs sudarant ir kitas netipines sutartis: [...] Išsaugoti visą medžiagą, pagrindžiančią šalių ikisutartinius santykius ir derybas dėl sutarties sudarymo, jos sąlygų: el. laiškai, raštai ir pan. Kilus ginčui, tokie įrodymai yra esminiai aiškinantis, kokia buvo tikroji šalių valia ir tikrieji tikslai sutarties sudarymo metu.",
+          "Šaltinis": "vz.lt",
+          "Šaltinio rūšis": "internetinė žiniasklaida",
+          "Metai": "2022",
+          "Kita metrika": "03 24.",
+          "Pavyzdį pateikė": "Rita M."
+        },
+        "4-as pavyzdys": {
+          "Pavyzdys": "Europos Sąjungos (ES) reglamento dėl su tvarumu susijusios informacijos atskleidimo finansinių paslaugų sektoriuje (angl. Sustainable Finance Disclosure Reguliation, SFDR) 6 straipsnio 3 dalies f punktas nustato, kad ikisutartinė informacija klientui turi būti pateikta raštu, tačiau konkretaus jos pateikimo būdo nenurodo, tad ikisutartinės informacijos pateikimo klientui būdą pasirenka pats finansų rinkos dalyvis.",
+          "Šaltinis": "lb.lt",
+          "Šaltinio rūšis": "įvairi interneto informacija",
+          "Metai": "2026",
+          "Kita metrika": "(ne vėliau).",
+          "Pavyzdį pateikė": "Rita M."
+        },
+        "5-as pavyzdys": {
+          "Pavyzdys": "LAT Nutartyje išaiškino, kad ikisutartinė civilinė atsakomybė įprastai yra ribojama iki pasitikėjimo intereso gynimo, todėl negautos pajamos paprastai nebūna atlyginamos. Vis dėlto tam tikrais atvejais turi būti ginamas ir lūkesčio interesas.",
+          "Šaltinis": "teise.pro, aut. I. Maculevičienė.",
+          "Šaltinio rūšis": "įvairi interneto informacija",
+          "Metai": "2026",
+          "Kita metrika": "03 02.",
+          "Pavyzdį pateikė": "Rita M."
+        }
+      }
+    }
+  }
+}

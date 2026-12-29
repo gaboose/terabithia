@@ -1,0 +1,56 @@
+{
+  "uuid": "c80d207d-6946-4ebd-9a29-f58b379a4774",
+  "header": "pareiškinis, -ė (būdv.)",
+  "publishedDate": 1798456689947,
+  "details": {
+    "Bendroji informacija": {
+      "Kirčiuotos formos": "pareiški̇̀nis, pareiški̇̀nė",
+      "Kirčiuotė": "2",
+      "Rūšis": "naujadaras",
+      "Žodžio klasė": "darinys",
+      "Kalbos dalis": "būdvardis",
+      "Kilmė": "lietuvių",
+      "Duomenų pateikėjai": "pirmoji apie naujažodį pranešė Gita (2026-12-21).",
+      "Pateikta": "2026-12-28"
+    },
+    "Reikšmė ir vartosena": {
+      "Apibrėžtis": "kuris yra pareiškimo ar paraiškos tipo (apie dokumentus).",
+      "Vartojimo sritys": "administravimas",
+      "Semantiniai požymiai": "dokumentų rūšys",
+      "Vartosenos pavyzdžiai": {
+        "1-as pavyzdys": {
+          "Pavyzdys": "Rinkėjų parašų rinkimo lapai politinės kampanijos dalyviams išduodami per tris dienas nuo pareiškinių dokumentų pateikimo. Galutinis terminas pateikti pareiškinius dokumentus savivaldybės rinkimų komisijai yra gruodžio 30 d. 17 val.",
+          "Šaltinis": "lazdijai.lt",
+          "Šaltinio rūšis": "įvairi interneto informacija",
+          "Metai": "2022",
+          "Kita metrika": "12 15.",
+          "Pavyzdį pateikė": "Rita M."
+        },
+        "2-as pavyzdys": {
+          "Pavyzdys": "„Komisija turėtų iki sausio 24 dienos įvertinti pateiktų kandidatų pareiškinius dokumentus ir tvirtinti galutinius kandidatų sąrašus, tai mes ir darysime. Neatmestina, be abejo, tai kolegialus komisijos sprendimas, kad nepakeitus pareiškinio dokumento, šiuo konkrečiu atveju kandidato nuotraukos, bus braukiami kandidatai iš sąrašų“, – pažymėjo VRK vadovė.",
+          "Šaltinis": "kauno.diena.lt",
+          "Šaltinio rūšis": "internetinė žiniasklaida",
+          "Metai": "2023",
+          "Kita metrika": "01 04.",
+          "Pavyzdį pateikė": "Rita M."
+        },
+        "3-ias pavyzdys": {
+          "Pavyzdys": "VRK duomenimis, dalyvauti rinkimuose užsiregistravo 18 partijų, 40 politinių komitetų ir trys savarankiški kandidatai į merus. Trečiadienį taip pat prasidėjo politinių organizacijų ir kandidatų pareiškinių dokumentų pateikimas. Anot VRK, pirmieji pareiškinius dokumentus pateikė Tėvynės sąjunga-Lietuvos krikščionys demokratai. Jie kelia kandidatų sąrašus 58 Lietuvos savivaldybėse – visose, išskyrus Šalčininkų rajoną ir Visaginą.",
+          "Šaltinis": "delfi.lt (ELTA).",
+          "Šaltinio rūšis": "internetinė žiniasklaida",
+          "Metai": "2026",
+          "Kita metrika": "10 28.",
+          "Pavyzdį pateikė": "pirmoji Gita (2026-12-21)."
+        },
+        "4-as pavyzdys": {
+          "Pavyzdys": "Gruodžio 17 d. 17 val. baigėsi pareiškinių dokumentų priėmimas dalyvauti 2027 m. kovo 7 d. savivaldybių tarybų ir merų rinkimuose.",
+          "Šaltinis": "vrk.lt",
+          "Šaltinio rūšis": "įvairi interneto informacija",
+          "Metai": "2026",
+          "Kita metrika": "12 17.",
+          "Pavyzdį pateikė": "Rita M."
+        }
+      }
+    }
+  }
+}
