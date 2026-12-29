@@ -1,0 +1,66 @@
+{
+  "uuid": "6273cefd-a633-4f42-bcde-58a0342b158c",
+  "header": "laisvažodininkas, -ė",
+  "publishedDate": 1798545400260,
+  "details": {
+    "Bendroji informacija": {
+      "Kirčiuotos formos": "laisvažõdininkas, laisvažõdininkė",
+      "Kirčiuotė": "1",
+      "Rūšis": "naujadaras",
+      "Žodžio klasė": "darinys",
+      "Kalbos dalis": "daiktavardis",
+      "Kilmė": "lietuvių",
+      "Giminiški naujažodžiai": "laisvažodis, -ė (dktv.)",
+      "Pateikta": "2026-12-29"
+    },
+    "Reikšmė ir vartosena": {
+      "Apibrėžtis": "kultūrininkų ir žurnalistų 2025 m. pabaigoje išjudinto protesto prieš kėsinimąsi į žiniasklaidos laisvę, su šūkiais „Už laisvą žodį“, „Šalin rankas nuo laisvo žodžio!“ dalyvis.",
+      "Vartojimo sritys": "medijos, politika, visuomenė",
+      "Semantiniai požymiai": "politikos veikėjai",
+      "Kiti variantai": "laisvažodis, -ė (dktv.)",
+      "Sąsajos": "kultūrveibinai; šalinrankietis, -ė; šalinrankininkas, -ė",
+      "Vartosenos pavyzdžiai": {
+        "1-as pavyzdys": {
+          "Pavyzdys": "Laisvas žodis man, o ne tau. Tokios tų laisvažodininkų vertybės.﻿",
+          "Šaltinis": "reddit.com",
+          "Šaltinio rūšis": "el. komunikacija",
+          "Metai": "2025",
+          "Pavyzdį pateikė": "Rita M."
+        },
+        "2-as pavyzdys": {
+          "Pavyzdys": "Viskas taip suvelta, kad nebeaišku dėl ko, kam ir kodėl? Kultūrninkai, laisvažodininkai, antižemaitaitininkai, žinantys kas dirba Lietuvai, o kas ne, poligonininkai ir antipoligonininkai, trampininkai ir antitrampininkai...",
+          "Šaltinis": "ve.lt",
+          "Šaltinio rūšis": "internetinė žiniasklaida",
+          "Metai": "2026",
+          "Kita metrika": "01 13.",
+          "Naujažodį pavartojo": "Vytautas Čepas",
+          "Pavyzdį pateikė": "Rita M."
+        },
+        "3-ias pavyzdys": {
+          "Pavyzdys": "Įkliuvo šalinrankistė laisvažodininkė!",
+          "Šaltinis": "facebook.com",
+          "Šaltinio rūšis": "el. komunikacija",
+          "Metai": "2026",
+          "Kita metrika": "04 17.",
+          "Pavyzdį pateikė": "Rita M."
+        },
+        "4-as pavyzdys": {
+          "Pavyzdys": "Taip ir pasireiškia visų laisvažodininkų [...] prigimtis. kur prasideda pinigai, kurie paliečia asmeniškai juos, ten baigiasi principai, moralė, etika.",
+          "Šaltinis": "delfi.lt",
+          "Šaltinio rūšis": "el. komunikacija",
+          "Metai": "2026",
+          "Kita metrika": "12 29.",
+          "Pavyzdį pateikė": "Rita M."
+        },
+        "5-as pavyzdys": {
+          "Pavyzdys": "Puikus Nausėdos sprendimas. Pirmas - paskyrė tikrai kompetetingą ir principingą žmogų. Antra - išprovokavo visus laisvažodininkus ir juos aptarnaujančius expertus atsiskleisti tikruosius savo siekius.",
+          "Šaltinis": "facebook.com",
+          "Šaltinio rūšis": "el. komunikacija",
+          "Metai": "2026",
+          "Kita metrika": "rugsėjis.",
+          "Pavyzdį pateikė": "Rita M."
+        }
+      }
+    }
+  }
+}
