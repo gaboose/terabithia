@@ -1,0 +1,46 @@
+{
+  "uuid": "1f18c41c-94fd-4bab-9529-d1deb642f2d2",
+  "header": "AGI",
+  "publishedDate": 1798753264926,
+  "details": {
+    "Bendroji informacija": {
+      "Kirčiuotos formos": "AGI",
+      "Rūšis": "naujai skolinta santrumpa",
+      "Žodžio klasė": "skolinys",
+      "Kalbos dalis": "nėra",
+      "Kilmė": "anglų, AGI < Artificial General Intelligence „bendrasis dirbtinis intelektas“.",
+      "Pateikta": "2026-12-31"
+    },
+    "Reikšmė ir vartosena": {
+      "Apibrėžtis": "hipotetinis dirbtinis intelektas, galintis prilygti žmogaus intelektui ar jį pranokti.",
+      "Vartojimo sritys": "technologijos",
+      "Sąsajos": "čedžius; DI; dirbtelektas; dirbtinprotis; džipiti; eiajus; mąstyklė; neuronkė",
+      "Vartosenos pavyzdžiai": {
+        "1-as pavyzdys": {
+          "Pavyzdys": "Lietuvos dirbtinio intelekto asociacijos prezidentas, „Tribe of AI“ įkūrėjas Dovydas Čeilutka kalbėjo apie dirbtinio (AI) ir bendrojo dirbtinio intelekto (AGI) skirtumus, kurie dažnai yra painiojami: „Tai, ką turime dabar, yra siaurasis dirbtinis intelektas. Bendrasis dirbtinis intelektas yra protingesnis už žmogų visomis prasmėmis – ne tik skaičiavimais, bet ir kalba, įtikinėjimu. Bijoti AGI yra tas pats, kaip rūpintis žmonių pertekliumi Marse.“",
+          "Šaltinis": "bznstart.lt, aut. Julija Kuliešiūtė.",
+          "Šaltinio rūšis": "įvairi interneto informacija",
+          "Metai": "2020",
+          "Kita metrika": "11 26.",
+          "Pavyzdį pateikė": "Rita M."
+        },
+        "2-as pavyzdys": {
+          "Pavyzdys": "Žmonija dar niekada negyveno pasaulyje, kuriame gyventų protingesni už mus. Ten, kur susidūrėme su panašaus intelekto būtybėmis, mes jas sunaikinome. Šiandien esame pavojingai arti bendrojo dirbtinio intelekto (angl. Artificial General Intelligence – AGI) sukūrimo. Geriausių technologijų ekspertų vertinimu, pirmosios AGI tipo sistemos gali pasirodyti jau 2026–2028 m. [...]Norint suprasti, koks pavojus gali tykoti žmonijos, svarbu žinoti, kas yra AGI ir kuo jis skiriasi nuo įprasto DI, kurį galbūt jau naudojate kasdien darbui ar gyvenimui palengvinti. Pagrindinis skirtumas – dabartinis DI vis dar priklauso nuo žmogaus: jį reikia kurti, tobulinti, testuoti. O su AGI yra visiškai kitaip: jam žmonių nebereikia. Jis pats gali save mokyti, tobulinti ir veikti savarankiškai.",
+          "Šaltinis": "delfi.lt, aut. Svajūnas Plungė.",
+          "Šaltinio rūšis": "internetinė žiniasklaida",
+          "Metai": "2026",
+          "Kita metrika": "01 02.",
+          "Pavyzdį pateikė": "Rita M."
+        },
+        "3-ias pavyzdys": {
+          "Pavyzdys": "Kiek kartų per pastaruosius metus apsimetėte, kad suprantate, ką reiškia AGI? O kai kas nors prie kavos aparato paminėjo „haliucinacijas\" dirbtinio intelekto kontekste — linktelėjote ir tikėjotės, kad niekas nepaprašys paaiškinti? Jūs ne vieni. Dirbtinis intelektas per pastaruosius dvejus metus ne tik pakeitė pasaulį, bet ir sukūrė visiškai naują kalbą, kurios nesupranta net dalis technologijų pasaulio veteranų.",
+          "Šaltinis": "iblog.lt, aut. Deimantė.",
+          "Šaltinio rūšis": "tinklaraštis",
+          "Metai": "2026",
+          "Kita metrika": "05 30.",
+          "Pavyzdį pateikė": "Rita M."
+        }
+      }
+    }
+  }
+}

@@ -1,0 +1,66 @@
+{
+  "uuid": "902c5a13-3b10-450d-8997-a2755a5ed29d",
+  "header": "eiajus",
+  "publishedDate": 1798812794064,
+  "details": {
+    "Bendroji informacija": {
+      "Kirčiuotos formos": "eiãjus",
+      "Kirčiuotė": "2",
+      "Rūšis": "naujai skolintos šaknies žodis",
+      "Žodžio klasė": "skolinys",
+      "Kalbos dalis": "daiktavardis",
+      "Kilmė": "anglų, plg. AI [skaitoma: ei ai], lietuvių k. DI „dirbtinis intelektas“.",
+      "Pateikta": "2027-01-01"
+    },
+    "Reikšmė ir vartosena": {
+      "Apibrėžtis": "dirbtinis intelektas.",
+      "Vartojimo sritys": "technologijos",
+      "Kiti variantai": "ajajus; čedžius; DI; dirbtelektas; dirbtinprotis; džipiti; ei ai; mąstyklė; neuronkė",
+      "Sąsajos": "AGI",
+      "Vartosenos pavyzdžiai": {
+        "1-as pavyzdys": {
+          "Pavyzdys": "Švenčiat Heloweeną? Paprašiau savo eiajaus idėjų kostiumui, va ką gavau: „žurnalistė, kuri naktį ima interviu iš vaiduoklių [...].",
+          "Šaltinis": "threads.com",
+          "Šaltinio rūšis": "el. komunikacija",
+          "Metai": "2026",
+          "Kita metrika": "10 31.",
+          "Pavyzdį pateikė": "Rita M."
+        },
+        "2-as pavyzdys": {
+          "Pavyzdys": "Šis tekstas gimė įkvėptas gąsdinančio eiajumi feed’o.",
+          "Šaltinis": "augustejasiulyte.substack.com",
+          "Šaltinio rūšis": "tinklaraštis",
+          "Metai": "2026",
+          "Kita metrika": "12 05.",
+          "Naujažodį pavartojo": "Augustė Jasiulytė",
+          "Pavyzdį pateikė": "Rita M."
+        },
+        "3-ias pavyzdys": {
+          "Pavyzdys": "Kai \"Eiajus\" bus milijoną kartų už tave protingesnis, nieko tu iš tos rozetės neišjungsi.",
+          "Šaltinis": "youtube.com (kanalas „Pirmyn Podkastas“).",
+          "Šaltinio rūšis": "el. komunikacija",
+          "Metai": "2026",
+          "Kita metrika": "gruodis.",
+          "Pavyzdį pateikė": "Rita M."
+        },
+        "4-as pavyzdys": {
+          "Pavyzdys": "Tie, kas dabar rašo “eiajus” ir mano, kad tai šmaikštu, yra tie patys nedadaryti dad joke genijai, kurie prieš 15 metų rašė “snukiaknygė” ir manė, kad tai labai juokinga.",
+          "Šaltinis": "linkedin.com",
+          "Šaltinio rūšis": "el. komunikacija",
+          "Metai": "2026",
+          "Kita metrika": "gruodis.",
+          "Naujažodį pavartojo": "Andrius Užkalnis",
+          "Pavyzdį pateikė": "Rita M."
+        },
+        "5-as pavyzdys": {
+          "Pavyzdys": "išmok AI rašyt, jei debilišką žargoną anglizmo vartoji tai bent tas būtų \"eiajus\" o ne \"ajajus\".",
+          "Šaltinis": "reddit.com﻿",
+          "Šaltinio rūšis": "el. komunikacija",
+          "Metai": "2026",
+          "Kita metrika": "lapkritis.",
+          "Pavyzdį pateikė": "Rita M."
+        }
+      }
+    }
+  }
+}
